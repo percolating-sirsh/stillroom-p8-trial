@@ -5,7 +5,7 @@
    "card": "7-first-cards",
    "claimed": 1797105511.461,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.4,
+   "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -18,12 +18,16 @@
    ]
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card 8-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "8-store"
+ ],
  "project": "stillroom",
  "trunk": {
   "build": null,
@@ -33,6 +37,6 @@
  "working": [
   "codex"
  ],
- "written": 1797105536.3,
- "written_at": "2026-12-12 19:58:56 UTC"
+ "written": 1797105539.2,
+ "written_at": "2026-12-12 19:58:59 UTC"
 }

@@ -1,0 +1,17 @@
+{
+ "accept": "A batch and its observations survive rebuilding the store; stale writes are refused.",
+ "after": [],
+ "do": [
+  "Claim the card and read its interfaces and signed soft contracts.",
+  "Edit only through p8 open and p8 put; run p8 test for this module.",
+  "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+ ],
+ "id": "8-store",
+ "module": "store",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "store"
+ ],
+ "title": "Persist batch journals atomically in SQLite"
+}
