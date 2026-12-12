@@ -5,7 +5,7 @@
    "card": "14-publish",
    "claimed": 1797106198.135,
    "last_sign_minutes_ago": 0.4,
-   "minutes_in_hand": 1.3,
+   "minutes_in_hand": 1.4,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -20,13 +20,13 @@
   {
    "agent": "journal",
    "card": "join-web",
-   "minutes_ago": 0.8,
+   "minutes_ago": 0.9,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "12-web-journal",
-   "minutes_ago": 2.2,
+   "minutes_ago": 2.3,
    "state": "finished"
   }
  ],
@@ -45,6 +45,6 @@
  "working": [
   "codex"
  ],
- "written": 1797106278.1,
- "written_at": "2026-12-12 20:11:18 UTC"
+ "written": 1797106282.4,
+ "written_at": "2026-12-12 20:11:22 UTC"
 }
