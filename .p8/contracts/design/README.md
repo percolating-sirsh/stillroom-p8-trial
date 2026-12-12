@@ -1,6 +1,6 @@
 # Stillroom design contract
 
-Not signed off. Presented for named acceptance at founding card six.
+Signed off by sirsh on 2026-12-12.
 
 Open `stillroom.html`: an original, self-contained HTML mockup with no remote assets.
 It shows the shelf, a batch journal and the new-batch form at desktop and phone widths.

@@ -77,7 +77,7 @@ These were tensions in the first draft. The supervisor asked for the plain ones 
 
 ## This project
 
-Not signed off. Presented for named acceptance at founding card six.
+Signed off by sirsh on 2026-12-12.
 
 - Observation over optimisation: record what happened, with no health or food-safety verdict. [PRJ-1, SOFT-1]
 - A batch has one journal; a check-in is a person-chosen date, never a predicted readiness score. [SOFT-1]
