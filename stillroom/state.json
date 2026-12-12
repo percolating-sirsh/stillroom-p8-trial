@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "14-publish",
    "claimed": 1797106198.135,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.3,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -22,14 +22,14 @@
    "card": "join-web",
    "claimed": 1797106198.286,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "app",
-   "note": null,
-   "of": null,
+   "note": "Checking foreign Host and matching Origin on composed reads and writes",
+   "of": 2,
    "reason": null,
    "state": "working",
-   "step": null,
+   "step": 1,
    "surface": [
     "app"
    ]
@@ -37,13 +37,13 @@
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 8.9,
+   "minutes_ago": 9.2,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "12-web-journal",
-   "minutes_ago": 0.9,
+   "minutes_ago": 1.2,
    "state": "finished"
   }
  ],
@@ -63,6 +63,6 @@
   "codex",
   "journal"
  ],
- "written": 1797106199.1,
- "written_at": "2026-12-12 20:09:59 UTC"
+ "written": 1797106218.3,
+ "written_at": "2026-12-12 20:10:18 UTC"
 }
