@@ -77,4 +77,12 @@ These were tensions in the first draft. The supervisor asked for the plain ones 
 
 ## This project
 
-Not signed off. What this project believes and what it refuses, beyond the above, as short statements an agent can decide from.
+Not signed off. Presented for named acceptance at founding card six.
+
+- Observation over optimisation: record what happened, with no health or food-safety verdict. [PRJ-1, SOFT-1]
+- A batch has one journal; a check-in is a person-chosen date, never a predicted readiness score. [SOFT-1]
+- Local, single-person ownership; SQLite is durable, and a failed save never appears successful. [PRJ-1, SOFT-1]
+- Sample content is labelled and optional. Empty, error and populated states all belong to the product. [SOFT-1]
+- Keyboard access, readable contrast and a usable narrow screen are part of beauty. [SOFT-1]
+- No accounts, notifications, public editing, recipe advice or automated readiness judgements in this edition. [SOFT-1]
+- GitHub Pages is a public design preview; the working Python app runs locally. [SOFT-1]
