@@ -1,0 +1,22 @@
+{
+ "accept": "Done when an agent can build one module against the others' contracts and fakes, so the work can be cut into cards.",
+ "do": [
+  "p8 claim 5-interfaces --agent <you>",
+  "A file you write by hand is edited through the tool: p8 open 5-interfaces <path> --agent <you> says where its copy is, you edit the copy, and p8 put 5-interfaces --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+  "For each module, write <package>/<module>/interface.py: a typing.Protocol with the operations the module offers, typed, and the signature of build() in its docstring.",
+  "Write a fake for each in fakes/, from the contract alone.",
+  "Write tests/<module>/test_contract.py: each test's docstring starts with the id of the clause it tests. Use real() from tests/util.py, so a module that is not built yet is skipped, not failed.",
+  "Each operation is one line in the commit message: Clause: <PREFIX>-<n>: <text>. The prefix of each module is in the schematic.",
+  "p8 commit 5-interfaces --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+  "p8 done 5-interfaces --agent <you>"
+ ],
+ "id": "5-interfaces",
+ "module": "project",
+ "owner": null,
+ "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+ "status": "open",
+ "surface": [
+  "contracts"
+ ],
+ "title": "Write the hard contracts: an interface, a fake and a contract test for each module"
+}

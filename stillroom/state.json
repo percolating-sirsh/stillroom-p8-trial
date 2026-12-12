@@ -7,7 +7,8 @@
   "fault line: the card 1-brief is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card 2-settings is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card 3-soft-contracts is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 4-schematic is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card 4-schematic is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -17,7 +18,8 @@
   "1-brief",
   "2-settings",
   "3-soft-contracts",
-  "4-schematic"
+  "4-schematic",
+  "5-interfaces"
  ],
  "project": "stillroom",
  "trunk": {
@@ -26,6 +28,6 @@
   "subject": null
  },
  "working": [],
- "written": 1797101502.1,
+ "written": 1797101502.9,
  "written_at": "2026-12-12 18:51:42 UTC"
 }
