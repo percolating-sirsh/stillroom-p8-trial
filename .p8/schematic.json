@@ -1,0 +1,200 @@
+{
+  "name": "stillroom",
+  "package": "stillroom",
+  "about": "This file is the source. Boxes are modules, arrows are allowed dependencies. Nothing may import across a missing arrow. NO PATTERNS. Every tracked file belongs to exactly one module: the module lists the file by its full path in files, or the file sits under one of the module's homes, and a listed file wins over a home. A built module owns its implementation folder stillroom/<module>/_impl and its test folder tests/<module>, and nothing else. The module contracts belongs to the design stage: it lists every interface.py, every test_contract.py and every package marker by full path, and its home is fakes. So an interface and its implementation are never in the same module, and the agent that builds a module cannot commit a change to its contract, its fake or its gating tests. The module app belongs to the join stage: the composition root and the acceptance tests. The module project holds this folder and the README. A card names modules in surface and its box is exactly those modules. No box is written by hand.",
+  "status": "draft, not signed off",
+  "modules": [
+    {
+      "id": "contracts",
+      "name": "Contracts",
+      "layer": "group",
+      "tier": null,
+      "prefix": "CON",
+      "table": null,
+      "homes": [
+        "fakes"
+      ],
+      "files": [
+        "tests/__init__.py",
+        "tests/util.py"
+      ]
+    },
+    {
+      "id": "app",
+      "name": "Composition root",
+      "layer": "composition",
+      "tier": null,
+      "prefix": "ACC",
+      "table": null,
+      "homes": [
+        "tests/acceptance"
+      ],
+      "files": [
+        "stillroom/__init__.py",
+        "stillroom/app.py"
+      ]
+    },
+    {
+      "id": "project",
+      "name": "Project",
+      "layer": "group",
+      "tier": null,
+      "prefix": "PRJ",
+      "table": null,
+      "homes": [
+        ".p8",
+        "tests/project"
+      ],
+      "files": [
+        ".gitignore",
+        "README.md"
+      ]
+    }
+  ],
+  "arrows": [],
+  "cards": [
+    {
+      "id": "1-brief",
+      "module": "project",
+      "title": "Say what is being built, in the person's own words",
+      "surface": [
+        "project"
+      ],
+      "do": [
+        "p8 claim 1-brief --agent <you>",
+        "A file you write by hand is edited through the tool: p8 open 1-brief <path> --agent <you> says where its copy is, you edit the copy, and p8 put 1-brief --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+        "Write what is being built as the first paragraph of README.md, in the words of the person who asked for it: what it is and who it is for. Keep README.md short. Leave the rest of it as it is.",
+        "Give the project an origin now, so the founding can be delivered as its first pull request. A bare repository is an origin and no host is needed: git init --bare <folder>, then git remote add origin <folder or address>, git push origin main and p8 sync. Only this first push goes straight to main.",
+        "p8 commit 1-brief --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+        "p8 done 1-brief --agent <you>"
+      ],
+      "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+      "accept": "Done when anyone who opens README.md can say what the project is, so the settings can be chosen for it."
+    },
+    {
+      "id": "2-settings",
+      "module": "project",
+      "title": "See our defaults and change the few settings you care about",
+      "surface": [
+        "project"
+      ],
+      "do": [
+        "p8 claim 2-settings --agent <you>",
+        "A file you write by hand is edited through the tool: p8 open 2-settings <path> --agent <you> says where its copy is, you edit the copy, and p8 put 2-settings --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+        "p8 settings prints every setting with its default, what it means and what enforces it.",
+        "Change one with: p8 set <key> <value>. It rewrites .p8/config.json. Change only what this team would do differently.",
+        "If every default suits the project, say so as the second paragraph of README.md: \"Settings: the P8 Build defaults.\"",
+        "p8 commit 2-settings --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+        "p8 done 2-settings --agent <you>"
+      ],
+      "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+      "accept": "Done when p8 settings shows what this team chose, so the contracts are written under known rules."
+    },
+    {
+      "id": "3-soft-contracts",
+      "module": "project",
+      "title": "Write what the project believes, the words it uses and what it looks like",
+      "surface": [
+        "project"
+      ],
+      "do": [
+        "p8 claim 3-soft-contracts --agent <you>",
+        "A file you write by hand is edited through the tool: p8 open 3-soft-contracts <path> --agent <you> says where its copy is, you edit the copy, and p8 put 3-soft-contracts --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+        ".p8/contracts/philosophy.md is the philosophy of P8 Build, signed off. Read its section \"First\". Under \"## This project\" at its end, write what this project believes and what it refuses, as short statements an agent can decide from.",
+        ".p8/contracts/language.md: one word for one thing. List the words the product uses and the words it never uses.",
+        "If the product has a face, its design language (.p8/contracts/design/README.md) and its design specs (HTML mockups beside it) are sister contracts of the philosophy and are signed off with it. A mockup is the contract. If it has no face, say so there.",
+        "Research feeds this step. What was read and what was turned down goes in the commit message.",
+        "Replace each \"Not signed off.\" with \"Signed off by <person> on <date>.\" when the person agrees.",
+        "A decision with nothing to commit is not a decision. Every decision changes a contract: a belief or a refusal here, the language, a setting, the schematic or an interface. There is no log of decisions, and Git keeps the reasons in the commit.",
+        "p8 commit 3-soft-contracts --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+        "p8 done 3-soft-contracts --agent <you>"
+      ],
+      "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+      "accept": "Done when an agent can decide from the three files without asking, so the modules can be drawn."
+    },
+    {
+      "id": "4-schematic",
+      "module": "project",
+      "title": "Draw the modules, the arrows between them and who owns each file",
+      "surface": [
+        "project"
+      ],
+      "do": [
+        "p8 claim 4-schematic --agent <you>",
+        "A file you write by hand is edited through the tool: p8 open 4-schematic <path> --agent <you> says where its copy is, you edit the copy, and p8 put 4-schematic --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+        "Decide the modules: the few parts the product is made of, each small enough for one agent.",
+        "p8 init . --modules <a,b,c> adds them to .p8/schematic.json, each with its two folders and its contract stub, and gives the card 5-interfaces those modules. No pattern is written anywhere: every file has exactly one module.",
+        "Add the arrows by hand in .p8/schematic.json: \"arrows\": [[\"orders\", \"store\"]] says orders may use store. Nothing may import across a missing arrow.",
+        "p8 check must answer: schematic and imports agree. Then p8 init-board, so the board follows the schematic.",
+        "Commit with --leave-unowned: this commit is the schematic alone. The stubs init wrote belong to the next card.",
+        "p8 commit 4-schematic --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+        "p8 done 4-schematic --agent <you>"
+      ],
+      "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+      "accept": "Done when p8 who <path> names one module for every file, so each contract has a home."
+    },
+    {
+      "id": "5-interfaces",
+      "module": "project",
+      "title": "Write the hard contracts: an interface, a fake and a contract test for each module",
+      "surface": [
+        "contracts"
+      ],
+      "do": [
+        "p8 claim 5-interfaces --agent <you>",
+        "A file you write by hand is edited through the tool: p8 open 5-interfaces <path> --agent <you> says where its copy is, you edit the copy, and p8 put 5-interfaces --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+        "For each module, write <package>/<module>/interface.py: a typing.Protocol with the operations the module offers, typed, and the signature of build() in its docstring.",
+        "Write a fake for each in fakes/, from the contract alone.",
+        "Write tests/<module>/test_contract.py: each test's docstring starts with the id of the clause it tests. Use real() from tests/util.py, so a module that is not built yet is skipped, not failed.",
+        "Each operation is one line in the commit message: Clause: <PREFIX>-<n>: <text>. The prefix of each module is in the schematic.",
+        "p8 commit 5-interfaces --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+        "p8 done 5-interfaces --agent <you>"
+      ],
+      "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+      "accept": "Done when an agent can build one module against the others' contracts and fakes, so the work can be cut into cards."
+    },
+    {
+      "id": "6-acceptance",
+      "module": "project",
+      "title": "The person accepts the founding, by name",
+      "surface": [
+        "project"
+      ],
+      "do": [
+        "p8 claim 6-acceptance --agent <you>",
+        "A file you write by hand is edited through the tool: p8 open 6-acceptance <path> --agent <you> says where its copy is, you edit the copy, and p8 put 6-acceptance --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+        "This is the one place where work stops for a person. Time spent here is what lets agents work alone afterwards and the project still come out the way the person wants. After it, agents never wait again.",
+        "p8 init . --accept shows in one screen what is being accepted: the brief, each setting that differs from our default, the beliefs and refusals, the language, the modules and arrows, and the interfaces. The person reads it.",
+        "If something is wrong, change that contract now and show the screen again. After acceptance a change costs cards.",
+        "When the person agrees: p8 init . --accept \"<their name>\". It writes \"Signed off by <name> on <date>\" as the status of .p8/schematic.json and says it on the record. No card after this one can be claimed before that.",
+        "p8 commit 6-acceptance --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+        "Deliver the founding as the first pull request. Write a file with text under ## Context, ## Decision, ## Consequences and ## Alternatives rejected: the main decisions of the founding and what was turned down. It becomes the first chapter of the book.",
+        "p8 verify --agent <you>, then p8 pr founding --title \"ADR: the founding of <project>\" --body <file>. It pushes the branch pr/founding.",
+        "A host merges the pull request by rebase. With no host, land it by plain Git in any other clone of the origin: git fetch origin, git checkout -B landing origin/pr/founding, git rebase origin/main, git push origin HEAD:main.",
+        "p8 follow brings this folder in step with main. p8b build then writes the book in .p8/book.",
+        "p8 done 6-acceptance --agent <you>"
+      ],
+      "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+      "accept": "Done when the schematic names who signed it off and when, so the building cards can be cut and claimed."
+    },
+    {
+      "id": "7-first-cards",
+      "module": "project",
+      "title": "Cut the first building cards from the schematic",
+      "surface": [
+        "project"
+      ],
+      "do": [
+        "p8 claim 7-first-cards --agent <you>",
+        "A file you write by hand is edited through the tool: p8 open 7-first-cards <path> --agent <you> says where its copy is, you edit the copy, and p8 put 7-first-cards --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+        "Add one card for each piece of work to \"cards\" in .p8/schematic.json, after the founding cards: {\"id\": \"store\", \"module\": \"store\", \"title\": \"Build store\", \"surface\": [\"store\"]}. The surface is the modules the card may change. A card should take about flow.card_minutes.",
+        "p8 init-board opens them on the board. Commit the schematic.",
+        "Then agents take the cards: p8 claim <card> --agent <name>, build in <package>/<module>/_impl/__init__.py with a typed build(), p8 commit, p8 done. p8b build builds the trunk.",
+        "p8 commit 7-first-cards --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+        "p8 done 7-first-cards --agent <you>"
+      ],
+      "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+      "accept": "Done when p8 board shows building cards that are open, and an agent can claim one."
+    }
+  ]
+}
