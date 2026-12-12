@@ -1,0 +1,21 @@
+{
+ "accept": "Done when p8 settings shows what this team chose, so the contracts are written under known rules.",
+ "do": [
+  "p8 claim 2-settings --agent <you>",
+  "A file you write by hand is edited through the tool: p8 open 2-settings <path> --agent <you> says where its copy is, you edit the copy, and p8 put 2-settings --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+  "p8 settings prints every setting with its default, what it means and what enforces it.",
+  "Change one with: p8 set <key> <value>. It rewrites .p8/config.json. Change only what this team would do differently.",
+  "If every default suits the project, say so as the second paragraph of README.md: \"Settings: the P8 Build defaults.\"",
+  "p8 commit 2-settings --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+  "p8 done 2-settings --agent <you>"
+ ],
+ "id": "2-settings",
+ "module": "project",
+ "owner": null,
+ "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+ "status": "open",
+ "surface": [
+  "project"
+ ],
+ "title": "See our defaults and change the few settings you care about"
+}
