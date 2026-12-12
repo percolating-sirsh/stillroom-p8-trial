@@ -11,6 +11,9 @@ WEB-4: Invalid requests return 422, Missing 404, Conflict 409, StorageFailure 50
 no traceback or internals in public error messages. Errors never imply a saved change.
 WEB-5: The composition root binds to loopback; web rejects foreign Origin mutations.
 No permissive CORS. User content renders as text, never executable markup.
+WEB-7: Reject an untrusted Host with 403 before both reads and mutations, even
+when its Origin matches. Allowed hostnames: localhost, 127.0.0.1, ::1, and
+testserver for the in-process HTTP adapter. Reject malformed authority values.
 WEB-6: POST /api/samples creates three explicitly sample-marked batches once via
 stable IDs. It does not overwrite user data. Repeating it never duplicates a batch.
 UI saves retain input on failure and reuse operation IDs on retry. Finished batches

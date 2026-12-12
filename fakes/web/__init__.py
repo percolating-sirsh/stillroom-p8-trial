@@ -80,9 +80,21 @@ def errors(app: FastAPI) -> None:
 
 
 
+def local_host(authority: str) -> bool:
+    try:
+        value = urlsplit("//" + authority)
+        valid_port = value.port is None or 0 < value.port <= 65535
+        return (valid_port and value.hostname in ("localhost", "127.0.0.1", "::1", "testserver")
+                and not (value.username or value.password or value.path or value.query or value.fragment))
+    except ValueError:
+        return False
+
+
 def extras(app: FastAPI, journal: Journal) -> None:
     @app.middleware("http")
     async def origin(request: Request, call_next: RequestResponseEndpoint) -> Response:
+        if not local_host(request.headers.get("host", "")):
+            return JSONResponse({"detail": "Host not allowed"}, status_code=403)
         supplied = request.headers.get("origin")
         if supplied and request.method not in ("GET", "HEAD", "OPTIONS"):
             expected = urlsplit(str(request.base_url))

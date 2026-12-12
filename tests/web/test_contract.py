@@ -69,10 +69,15 @@ def test_home(kind: str) -> None:
 
 @pytest.mark.parametrize("kind", KINDS)
 def test_origin_guard(kind: str) -> None:
-    """WEB-5: A foreign website cannot mutate the local journal."""
+    """WEB-7: Untrusted Host is refused independently of Origin; foreign origins cannot mutate (WEB-5)."""
     with client(kind) as browser:
         response = browser.post("/api/batches", json=payload(), headers={"Origin": "https://foreign.test"})
         assert response.status_code == 403
+        assert browser.get("/api/batches").json() == []
+        for host in ("attacker.example:8742", "127.0.0.1.attacker.example", "user@localhost", "localhost:bad"):
+            headers = {"Host": host, "Origin": "http://" + host}
+            assert browser.get("/api/batches", headers=headers).status_code == 403
+            assert browser.post("/api/batches", json=payload(), headers=headers).status_code == 403
         assert browser.get("/api/batches").json() == []
         assert browser.post("/api/batches", json=payload(), headers={"Origin": "http://testserver"}).status_code == 201
 
