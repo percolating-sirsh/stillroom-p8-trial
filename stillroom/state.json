@@ -9,19 +9,19 @@
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 2.9,
+   "minutes_ago": 3.0,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 3.0,
+   "minutes_ago": 3.1,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "11-web-shelf",
-   "minutes_ago": 0.6,
+   "minutes_ago": 0.7,
    "state": "finished"
   }
  ],
@@ -40,6 +40,6 @@
   "subject": "web: the illustrated shelf reads and filters real saved batches"
  },
  "working": [],
- "written": 1797105848.2,
- "written_at": "2026-12-12 20:04:08 UTC"
+ "written": 1797105852.5,
+ "written_at": "2026-12-12 20:04:12 UTC"
 }
