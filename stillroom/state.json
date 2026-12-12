@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "14-publish",
    "claimed": 1797106198.135,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.8,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.9,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -51,6 +51,6 @@
  "working": [
   "codex"
  ],
- "written": 1797106248.4,
- "written_at": "2026-12-12 20:10:48 UTC"
+ "written": 1797106251.3,
+ "written_at": "2026-12-12 20:10:51 UTC"
 }
