@@ -21,7 +21,7 @@
    "agent": "journal",
    "card": "join-web",
    "claimed": 1797106198.286,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "app",
@@ -63,6 +63,6 @@
   "codex",
   "journal"
  ],
- "written": 1797106225.9,
- "written_at": "2026-12-12 20:10:25 UTC"
+ "written": 1797106226.5,
+ "written_at": "2026-12-12 20:10:26 UTC"
 }
