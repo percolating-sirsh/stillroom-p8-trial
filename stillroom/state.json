@@ -5,14 +5,14 @@
    "card": "12-web-journal",
    "claimed": 1797105879.026,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 2.2,
+   "minutes_in_hand": 2.7,
    "minutes_left": null,
    "module": "web",
-   "note": null,
-   "of": null,
+   "note": "Checking create, observations, retry, lifecycle and mobile in the real browser",
+   "of": 3,
    "reason": null,
    "state": "working",
-   "step": null,
+   "step": 3,
    "surface": [
     "web"
    ]
@@ -21,8 +21,8 @@
    "agent": "codex",
    "card": "15-host-boundary",
    "claimed": 1797105979.908,
-   "last_sign_minutes_ago": 0.5,
-   "minutes_in_hand": 0.5,
+   "last_sign_minutes_ago": 1.0,
+   "minutes_in_hand": 1.0,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -37,13 +37,13 @@
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 5.6,
+   "minutes_ago": 6.1,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 5.8,
+   "minutes_ago": 6.2,
    "state": "finished"
   }
  ],
@@ -63,6 +63,6 @@
   "codex",
   "web"
  ],
- "written": 1797106012.3,
- "written_at": "2026-12-12 20:06:52 UTC"
+ "written": 1797106041.5,
+ "written_at": "2026-12-12 20:07:21 UTC"
 }
