@@ -4,15 +4,15 @@
    "agent": "codex",
    "card": "1-brief",
    "claimed": 1797101547.098,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.7,
+   "last_sign_minutes_ago": 0.2,
+   "minutes_in_hand": 0.9,
    "minutes_left": null,
    "module": "project",
-   "note": null,
-   "of": null,
+   "note": "Brief written; isolated Python 3.12 selected",
+   "of": 6,
    "reason": null,
    "state": "working",
-   "step": null,
+   "step": 4,
    "surface": [
     "project"
    ]
@@ -36,12 +36,12 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "de514cffc7ed4a05eb25a9b9f1b5abf8dfddeda1",
-  "subject": "project: stillroom starts as p8 init made it, with its founding on the board"
+  "commit": "9ed02df9909d12da81bb8efdc73101e99ec4d8d6",
+  "subject": "project: Stillroom is a persistent personal fermentation journal"
  },
  "working": [
   "codex"
  ],
- "written": 1797101589.0,
- "written_at": "2026-12-12 18:53:08 UTC"
+ "written": 1797101601.6,
+ "written_at": "2026-12-12 18:53:21 UTC"
 }
