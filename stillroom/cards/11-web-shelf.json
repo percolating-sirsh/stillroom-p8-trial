@@ -11,9 +11,13 @@
  "id": "11-web-shelf",
  "module": "web",
  "owner": null,
- "status": "open",
+ "status": "waiting",
  "surface": [
   "web"
  ],
- "title": "Give real batches the approved Stillroom shelf"
+ "title": "Give real batches the approved Stillroom shelf",
+ "waits_on": [
+  "10-web-api"
+ ],
+ "waits_why": "Shelf follows the web API"
 }
