@@ -37,12 +37,12 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "5e28f8ce927fbfc2ce693f462b24dd3cb61dc5e8",
-  "subject": "design: Stillroom has a tactile shelf and a calm observation journal"
+  "commit": "c7609a34b8214be0af6a67f92fb64b2e21080446",
+  "subject": "architecture: persistence, journal workflows and the browser have separate owners"
  },
  "working": [
   "codex"
  ],
- "written": 1797102000.1,
- "written_at": "2026-12-12 19:00:00 UTC"
+ "written": 1797102002.5,
+ "written_at": "2026-12-12 19:00:02 UTC"
 }
