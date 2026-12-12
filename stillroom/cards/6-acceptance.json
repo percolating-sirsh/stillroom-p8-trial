@@ -1,0 +1,26 @@
+{
+ "accept": "Done when the schematic names who signed it off and when, so the building cards can be cut and claimed.",
+ "do": [
+  "p8 claim 6-acceptance --agent <you>",
+  "A file you write by hand is edited through the tool: p8 open 6-acceptance <path> --agent <you> says where its copy is, you edit the copy, and p8 put 6-acceptance --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+  "This is the one place where work stops for a person. Time spent here is what lets agents work alone afterwards and the project still come out the way the person wants. After it, agents never wait again.",
+  "p8 init . --accept shows in one screen what is being accepted: the brief, each setting that differs from our default, the beliefs and refusals, the language, the modules and arrows, and the interfaces. The person reads it.",
+  "If something is wrong, change that contract now and show the screen again. After acceptance a change costs cards.",
+  "When the person agrees: p8 init . --accept \"<their name>\". It writes \"Signed off by <name> on <date>\" as the status of .p8/schematic.json and says it on the record. No card after this one can be claimed before that.",
+  "p8 commit 6-acceptance --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+  "Deliver the founding as the first pull request. Write a file with text under ## Context, ## Decision, ## Consequences and ## Alternatives rejected: the main decisions of the founding and what was turned down. It becomes the first chapter of the book.",
+  "p8 verify --agent <you>, then p8 pr founding --title \"ADR: the founding of <project>\" --body <file>. It pushes the branch pr/founding.",
+  "A host merges the pull request by rebase. With no host, land it by plain Git in any other clone of the origin: git fetch origin, git checkout -B landing origin/pr/founding, git rebase origin/main, git push origin HEAD:main.",
+  "p8 follow brings this folder in step with main. p8b build then writes the book in .p8/book.",
+  "p8 done 6-acceptance --agent <you>"
+ ],
+ "id": "6-acceptance",
+ "module": "project",
+ "owner": null,
+ "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+ "status": "open",
+ "surface": [
+  "project"
+ ],
+ "title": "The person accepts the founding, by name"
+}
