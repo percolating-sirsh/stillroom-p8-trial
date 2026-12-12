@@ -16,9 +16,9 @@
  ],
  "id": "6-acceptance",
  "module": "project",
- "owner": null,
+ "owner": "codex",
  "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
- "status": "open",
+ "status": "doing",
  "surface": [
   "project"
  ],
