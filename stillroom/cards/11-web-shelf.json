@@ -1,0 +1,19 @@
+{
+ "accept": "The browser lists, searches and filters persisted batches in the accepted desktop and phone design.",
+ "after": [
+  "10-web-api"
+ ],
+ "do": [
+  "Claim the card and read its interfaces and signed soft contracts.",
+  "Edit only through p8 open and p8 put; run p8 test for this module.",
+  "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+ ],
+ "id": "11-web-shelf",
+ "module": "web",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "web"
+ ],
+ "title": "Give real batches the approved Stillroom shelf"
+}
