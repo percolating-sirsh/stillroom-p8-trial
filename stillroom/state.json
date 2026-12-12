@@ -4,8 +4,8 @@
    "agent": "web",
    "card": "12-web-journal",
    "claimed": 1797105879.026,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 4.4,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 4.5,
    "minutes_left": null,
    "module": "web",
    "note": "Checking create, observations, retry, lifecycle and mobile in the real browser",
@@ -21,8 +21,8 @@
    "agent": "codex",
    "card": "15-host-boundary",
    "claimed": 1797105979.908,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 2.7,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 2.8,
    "minutes_left": null,
    "module": "contracts",
    "note": "Regression and reference fake reject matching foreign Host/Origin; waiting for the implementation commit",
@@ -37,13 +37,13 @@
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 7.8,
+   "minutes_ago": 7.9,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 7.9,
+   "minutes_ago": 8.0,
    "state": "finished"
   }
  ],
@@ -63,6 +63,6 @@
   "codex",
   "web"
  ],
- "written": 1797106143.4,
- "written_at": "2026-12-12 20:09:03 UTC"
+ "written": 1797106146.7,
+ "written_at": "2026-12-12 20:09:06 UTC"
 }
