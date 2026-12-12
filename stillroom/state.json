@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "2-settings",
    "claimed": 1797101611.417,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -35,12 +35,12 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "9ed02df9909d12da81bb8efdc73101e99ec4d8d6",
-  "subject": "project: Stillroom is a persistent personal fermentation journal"
+  "commit": "41a27fb94c6b03dd89f66af7352070e668a9fb46",
+  "subject": "project: founding retains the P8 Build defaults"
  },
  "working": [
   "codex"
  ],
- "written": 1797101629.3,
- "written_at": "2026-12-12 18:53:49 UTC"
+ "written": 1797101634.2,
+ "written_at": "2026-12-12 18:53:54 UTC"
 }
