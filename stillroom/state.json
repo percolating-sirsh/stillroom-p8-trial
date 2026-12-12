@@ -19,7 +19,6 @@
   }
  ],
  "faults": [
-  "fault line: 1 files of the module project were edited in place in the shared folder and never put: .p8/schematic.json. Its holder codex opens them as they stand: p8 open 6-acceptance <path>.",
   "fault line: the card 6-acceptance has been in the hands of codex for 51 minutes, past the 10 of flow.card_minutes. Cut it smaller, or record what blocks it with p8 need."
  ],
  "needs_unclaimed": {
@@ -32,12 +31,12 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "998349f7bb255d46f6971bbcd28b04a6e18500cd",
-  "subject": "contracts: journal workflows are executable before implementation begins"
+  "commit": "f7f586bc9f5c63b0649600d676d32ac271a5eb96",
+  "subject": "project: sirsh accepts Stillroom\u2019s founding"
  },
  "working": [
   "codex"
  ],
- "written": 1797105466.2,
- "written_at": "2026-12-12 19:57:46 UTC"
+ "written": 1797105467.4,
+ "written_at": "2026-12-12 19:57:47 UTC"
 }
