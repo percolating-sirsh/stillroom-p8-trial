@@ -21,8 +21,8 @@
    "agent": "journal",
    "card": "9-journal",
    "claimed": 1797105583.884,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 1.4,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 1.5,
    "minutes_left": null,
    "module": "journal",
    "note": "Journal acceptance exercised; preparing verified commit",
@@ -63,6 +63,6 @@
   "journal",
   "web"
  ],
- "written": 1797105670.8,
- "written_at": "2026-12-12 20:01:10 UTC"
+ "written": 1797105671.4,
+ "written_at": "2026-12-12 20:01:11 UTC"
 }
