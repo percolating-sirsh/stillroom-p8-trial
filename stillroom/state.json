@@ -4,7 +4,7 @@
    "agent": "codex",
    "card": "5-interfaces",
    "claimed": 1797102011.454,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 5.6,
    "minutes_left": null,
    "module": "project",
@@ -37,12 +37,12 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "c7609a34b8214be0af6a67f92fb64b2e21080446",
-  "subject": "architecture: persistence, journal workflows and the browser have separate owners"
+  "commit": "998349f7bb255d46f6971bbcd28b04a6e18500cd",
+  "subject": "contracts: journal workflows are executable before implementation begins"
  },
  "working": [
   "codex"
  ],
- "written": 1797102346.0,
- "written_at": "2026-12-12 19:05:45 UTC"
+ "written": 1797102350.4,
+ "written_at": "2026-12-12 19:05:50 UTC"
 }
