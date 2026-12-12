@@ -391,6 +391,15 @@
         "Edit only through p8 open and p8 put; run p8 test for this module.",
         "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
       ]
+    },
+    {
+      "id": "15-host-boundary",
+      "module": "contracts",
+      "title": "Require a trusted local Host independently of Origin",
+      "surface": [
+        "contracts"
+      ],
+      "accept": "The public HTTP contract rejects matching foreign Host and Origin values for reads and writes."
     }
   ]
 }
