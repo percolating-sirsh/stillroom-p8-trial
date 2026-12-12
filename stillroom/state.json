@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "7-first-cards",
    "claimed": 1797105511.461,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.5,
+   "last_sign_minutes_ago": 0.2,
+   "minutes_in_hand": 0.6,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -42,12 +42,12 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "d558d1df86c79f6ae011f14f41b4d183c4fabff9",
-  "subject": "project: sirsh accepts Stillroom\u2019s founding"
+  "commit": "0073295be642928ff62a85ed02f36d784a0d4886",
+  "subject": "project: implementation is divided into independently owned milestones"
  },
  "working": [
   "codex"
  ],
- "written": 1797105541.5,
- "written_at": "2026-12-12 19:59:01 UTC"
+ "written": 1797105545.3,
+ "written_at": "2026-12-12 19:59:05 UTC"
 }
