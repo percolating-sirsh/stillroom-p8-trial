@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "3-soft-contracts",
    "claimed": 1797101643.714,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 5.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 5.1,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -40,6 +40,6 @@
  "working": [
   "codex"
  ],
- "written": 1797101945.5,
- "written_at": "2026-12-12 18:59:05 UTC"
+ "written": 1797101949.4,
+ "written_at": "2026-12-12 18:59:09 UTC"
 }
