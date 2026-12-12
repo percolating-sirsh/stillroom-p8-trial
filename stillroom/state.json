@@ -3,23 +3,8 @@
   {
    "agent": "codex",
    "card": "5-interfaces",
-   "claimed": 1797102011.454,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 5.7,
-   "minutes_left": null,
-   "module": "project",
-   "note": "Typing storage, journal and HTTP contracts with executable fakes",
-   "of": 8,
-   "reason": null,
-   "state": "working",
-   "step": 3,
-   "surface": [
-    "contracts",
-    "store",
-    "journal",
-    "web",
-    "app"
-   ]
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [
@@ -40,9 +25,7 @@
   "commit": "998349f7bb255d46f6971bbcd28b04a6e18500cd",
   "subject": "contracts: journal workflows are executable before implementation begins"
  },
- "working": [
-  "codex"
- ],
- "written": 1797102354.3,
+ "working": [],
+ "written": 1797102354.9,
  "written_at": "2026-12-12 19:05:54 UTC"
 }
