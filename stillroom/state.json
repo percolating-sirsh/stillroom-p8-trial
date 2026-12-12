@@ -1,23 +1,32 @@
 {
- "agents": [],
+ "agents": [
+  {
+   "agent": "codex",
+   "card": "1-brief",
+   "claimed": 1797101547.098,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "project",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "project"
+   ]
+  }
+ ],
  "faults": [
-  "fault line: 2 files of the module app were edited in place in the shared folder and never put: stillroom/__init__.py, stillroom/app.py. Nobody holds it.",
-  "fault line: 3 files of the module contracts were edited in place in the shared folder and never put: fakes/__init__.py, tests/__init__.py, tests/util.py. Nobody holds it.",
-  "fault line: 23 files of the module project were edited in place in the shared folder and never put: .gitignore, .p8/config.json, .p8/contracts/design/README.md and 20 more. Nobody holds it.",
-  "fault line: the card 1-brief is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 2-settings is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 3-soft-contracts is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 4-schematic is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 6-acceptance is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: 991 files of the module none were edited in place in the shared folder and never put: .venv/bin/Activate.ps1, .venv/bin/activate, .venv/bin/activate.csh and 988 more. Nobody holds it.",
+  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
  "open_unheld": [
-  "1-brief",
   "2-settings",
   "3-soft-contracts",
   "4-schematic",
@@ -28,10 +37,12 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": null,
-  "subject": null
+  "commit": "de514cffc7ed4a05eb25a9b9f1b5abf8dfddeda1",
+  "subject": "project: stillroom starts as p8 init made it, with its founding on the board"
  },
- "working": [],
- "written": 1797101504.4,
- "written_at": "2026-12-12 18:51:44 UTC"
+ "working": [
+  "codex"
+ ],
+ "written": 1797101547.3,
+ "written_at": "2026-12-12 18:52:27 UTC"
 }
