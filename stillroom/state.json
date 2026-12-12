@@ -4,8 +4,8 @@
    "agent": "web",
    "card": "10-web-api",
    "claimed": 1797105597.195,
-   "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 1.3,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 1.4,
    "minutes_left": null,
    "module": "web",
    "note": null,
@@ -20,13 +20,13 @@
   {
    "agent": "codex",
    "card": "7-first-cards",
-   "minutes_ago": 2.1,
+   "minutes_ago": 2.2,
    "state": "finished"
   },
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   },
   {
@@ -51,6 +51,6 @@
  "working": [
   "web"
  ],
- "written": 1797105677.7,
- "written_at": "2026-12-12 20:01:17 UTC"
+ "written": 1797105678.2,
+ "written_at": "2026-12-12 20:01:18 UTC"
 }
