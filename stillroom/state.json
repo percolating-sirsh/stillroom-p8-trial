@@ -3,19 +3,8 @@
   {
    "agent": "codex",
    "card": "4-schematic",
-   "claimed": 1797101954.45,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.9,
-   "minutes_left": null,
-   "module": "project",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "project"
-   ]
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [
@@ -23,7 +12,9 @@
   "fault line: 1 files of the module journal were edited in place in the shared folder and never put: tests/journal/__init__.py. Nobody holds it.",
   "fault line: 1 files of the module store were edited in place in the shared folder and never put: tests/store/__init__.py. Nobody holds it.",
   "fault line: 1 files of the module web were edited in place in the shared folder and never put: tests/web/__init__.py. Nobody holds it.",
-  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 6-acceptance is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -40,9 +31,7 @@
   "commit": "c7609a34b8214be0af6a67f92fb64b2e21080446",
   "subject": "architecture: persistence, journal workflows and the browser have separate owners"
  },
- "working": [
-  "codex"
- ],
- "written": 1797102007.2,
+ "working": [],
+ "written": 1797102007.8,
  "written_at": "2026-12-12 19:00:07 UTC"
 }
