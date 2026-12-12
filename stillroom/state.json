@@ -19,9 +19,20 @@
   },
   {
    "agent": "journal",
-   "card": "9-journal",
-   "minutes_ago": 8.7,
-   "state": "finished"
+   "card": "join-web",
+   "claimed": 1797106198.286,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "app",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "app"
+   ]
   },
   {
    "agent": "store",
@@ -36,16 +47,12 @@
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card join-web is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "join-web"
- ],
+ "open_unheld": [],
  "project": "stillroom",
  "trunk": {
   "build": null,
@@ -53,8 +60,9 @@
   "subject": "contracts: local HTTP access rejects foreign hosts independently of origins"
  },
  "working": [
-  "codex"
+  "codex",
+  "journal"
  ],
- "written": 1797106198.2,
- "written_at": "2026-12-12 20:09:58 UTC"
+ "written": 1797106199.1,
+ "written_at": "2026-12-12 20:09:59 UTC"
 }
