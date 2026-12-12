@@ -1,0 +1,17 @@
+{
+ "accept": "HTTP contract tests exercise all routes, error mappings, origin checks and sample loading.",
+ "after": [],
+ "do": [
+  "Claim the card and read its interfaces and signed soft contracts.",
+  "Edit only through p8 open and p8 put; run p8 test for this module.",
+  "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+ ],
+ "id": "10-web-api",
+ "module": "web",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "web"
+ ],
+ "title": "Serve validated JSON workflows and a working entry page"
+}
