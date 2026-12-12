@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "15-host-boundary",
    "claimed": 1797105979.908,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 2.8,
+   "last_sign_minutes_ago": 0.3,
+   "minutes_in_hand": 3.0,
    "minutes_left": null,
    "module": "contracts",
    "note": "Regression and reference fake reject matching foreign Host/Origin; waiting for the implementation commit",
@@ -20,19 +20,19 @@
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 7.9,
+   "minutes_ago": 8.1,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 8.0,
+   "minutes_ago": 8.2,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "12-web-journal",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
@@ -53,6 +53,6 @@
  "working": [
   "codex"
  ],
- "written": 1797106147.3,
- "written_at": "2026-12-12 20:09:07 UTC"
+ "written": 1797106159.6,
+ "written_at": "2026-12-12 20:09:19 UTC"
 }
