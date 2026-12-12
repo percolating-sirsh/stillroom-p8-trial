@@ -35,6 +35,7 @@
   "11-web-shelf",
   "12-web-journal",
   "13-compose",
+  "14-publish",
   "8-store",
   "9-journal"
  ],
@@ -47,6 +48,6 @@
  "working": [
   "codex"
  ],
- "written": 1797105541.1,
+ "written": 1797105541.5,
  "written_at": "2026-12-12 19:59:01 UTC"
 }

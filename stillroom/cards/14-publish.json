@@ -1,0 +1,20 @@
+{
+ "accept": "GitHub Pages serves a labelled preview and the README gives verified local run instructions.",
+ "after": [
+  "12-web-journal",
+  "13-compose"
+ ],
+ "do": [
+  "Claim the card and read its interfaces and signed soft contracts.",
+  "Edit only through p8 open and p8 put; run p8 test for this module.",
+  "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+ ],
+ "id": "14-publish",
+ "module": "project",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "project"
+ ],
+ "title": "Publish the approved design preview and reproducible setup"
+}
