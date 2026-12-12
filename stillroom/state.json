@@ -4,7 +4,7 @@
    "agent": "codex",
    "card": "7-first-cards",
    "claimed": 1797105511.461,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "project",
@@ -19,14 +19,16 @@
   }
  ],
  "faults": [
-  "fault line: the card 8-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card 8-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 9-journal is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
  "open_unheld": [
-  "8-store"
+  "8-store",
+  "9-journal"
  ],
  "project": "stillroom",
  "trunk": {
@@ -37,6 +39,6 @@
  "working": [
   "codex"
  ],
- "written": 1797105539.2,
+ "written": 1797105539.6,
  "written_at": "2026-12-12 19:58:59 UTC"
 }

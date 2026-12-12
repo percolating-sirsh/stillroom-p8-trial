@@ -1,0 +1,17 @@
+{
+ "accept": "Create, observe, search, finish, reopen and reschedule through the journal interface.",
+ "after": [],
+ "do": [
+  "Claim the card and read its interfaces and signed soft contracts.",
+  "Edit only through p8 open and p8 put; run p8 test for this module.",
+  "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+ ],
+ "id": "9-journal",
+ "module": "journal",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "journal"
+ ],
+ "title": "Make journal workflows safe to retry"
+}
