@@ -3,25 +3,25 @@
   {
    "agent": "codex",
    "card": "13-compose",
-   "minutes_ago": 0.8,
+   "minutes_ago": 1.0,
    "state": "finished"
   },
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 3.0,
+   "minutes_ago": 3.1,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 3.1,
+   "minutes_ago": 3.2,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "11-web-shelf",
-   "minutes_ago": 0.7,
+   "minutes_ago": 0.8,
    "state": "finished"
   }
  ],
@@ -36,10 +36,10 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "9ac1f3a9a783a9d3cf0196d228836436541562c3",
+  "commit": "ac0d53ad6e2dc72c37a4503d76e09d5711da262f",
   "subject": "web: the illustrated shelf reads and filters real saved batches"
  },
  "working": [],
- "written": 1797105852.5,
- "written_at": "2026-12-12 20:04:12 UTC"
+ "written": 1797105861.4,
+ "written_at": "2026-12-12 20:04:21 UTC"
 }
