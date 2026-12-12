@@ -4,8 +4,8 @@
    "agent": "web",
    "card": "12-web-journal",
    "claimed": 1797105879.026,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 1.2,
+   "last_sign_minutes_ago": 0.4,
+   "minutes_in_hand": 1.6,
    "minutes_left": null,
    "module": "web",
    "note": null,
@@ -20,37 +20,41 @@
   {
    "agent": "codex",
    "card": "13-compose",
-   "minutes_ago": 2.5,
+   "minutes_ago": 2.9,
    "state": "finished"
   },
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 4.6,
+   "minutes_ago": 5.0,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 4.8,
+   "minutes_ago": 5.2,
    "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card 15-host-boundary is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [],
+ "open_unheld": [
+  "15-host-boundary"
+ ],
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "ac0d53ad6e2dc72c37a4503d76e09d5711da262f",
-  "subject": "web: the illustrated shelf reads and filters real saved batches"
+  "commit": "14bc565595092e2210c776966b73020546dbef72",
+  "subject": "card: Require a trusted local Host independently of Origin"
  },
  "working": [
   "web"
  ],
- "written": 1797105953.6,
- "written_at": "2026-12-12 20:05:53 UTC"
+ "written": 1797105976.3,
+ "written_at": "2026-12-12 20:06:16 UTC"
 }
