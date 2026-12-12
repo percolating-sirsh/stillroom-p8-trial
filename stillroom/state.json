@@ -4,8 +4,8 @@
    "agent": "web",
    "card": "10-web-api",
    "claimed": 1797105597.195,
-   "last_sign_minutes_ago": 1.0,
-   "minutes_in_hand": 1.0,
+   "last_sign_minutes_ago": 1.1,
+   "minutes_in_hand": 1.1,
    "minutes_left": null,
    "module": "web",
    "note": null,
@@ -21,8 +21,8 @@
    "agent": "store",
    "card": "8-store",
    "claimed": 1797105574.3,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 1.4,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 1.5,
    "minutes_left": null,
    "module": "store",
    "note": "SQLite persistence and revision contracts pass; checking atomic rollback and concurrent writers",
@@ -38,8 +38,8 @@
    "agent": "journal",
    "card": "9-journal",
    "claimed": 1797105583.884,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 1.2,
+   "last_sign_minutes_ago": 0.2,
+   "minutes_in_hand": 1.3,
    "minutes_left": null,
    "module": "journal",
    "note": "Implementing validated batch changes and safe retries",
@@ -54,7 +54,7 @@
   {
    "agent": "codex",
    "card": "7-first-cards",
-   "minutes_ago": 1.8,
+   "minutes_ago": 1.9,
    "state": "finished"
   }
  ],
@@ -67,14 +67,14 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "0073295be642928ff62a85ed02f36d784a0d4886",
-  "subject": "project: implementation is divided into independently owned milestones"
+  "commit": "a56297a3ce09872d1f38effab8bd9791a72ebf0a",
+  "subject": "store: SQLite commits complete batch journals and rejects stale writers"
  },
  "working": [
   "journal",
   "store",
   "web"
  ],
- "written": 1797105658.4,
- "written_at": "2026-12-12 20:00:58 UTC"
+ "written": 1797105662.6,
+ "written_at": "2026-12-12 20:01:02 UTC"
 }
