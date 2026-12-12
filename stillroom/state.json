@@ -21,8 +21,8 @@
    "agent": "codex",
    "card": "15-host-boundary",
    "claimed": 1797105979.908,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.1,
+   "last_sign_minutes_ago": 0.2,
+   "minutes_in_hand": 0.2,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -43,7 +43,7 @@
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 5.3,
+   "minutes_ago": 5.4,
    "state": "finished"
   }
  ],
@@ -63,6 +63,6 @@
   "codex",
   "web"
  ],
- "written": 1797105986.8,
- "written_at": "2026-12-12 20:06:26 UTC"
+ "written": 1797105989.6,
+ "written_at": "2026-12-12 20:06:29 UTC"
 }
