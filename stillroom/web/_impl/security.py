@@ -13,6 +13,8 @@ def install_security(app: FastAPI) -> None:
 
     @app.middleware("http")
     async def protect(request: Request, call_next: RequestResponseEndpoint) -> Response:
+        if not trusted_host(request.headers.get("host", "")):
+            return JSONResponse({"detail": "Host not allowed"}, status_code=403)
         origin = request.headers.get("origin")
         if origin and request.method not in ("GET", "HEAD", "OPTIONS"):
             actual = urlsplit(origin)
@@ -42,3 +44,15 @@ def install_errors(app: FastAPI) -> None:
     @app.exception_handler(StorageFailure)
     async def unavailable(request: Request, exc: StorageFailure) -> JSONResponse:
         return JSONResponse({"detail": "We could not save your change. Please try again."}, status_code=503)
+
+
+def trusted_host(value: str) -> bool:
+    try:
+        address = urlsplit("//" + value)
+        port = address.port
+        return (address.hostname in ("localhost", "127.0.0.1", "::1", "testserver")
+                and address.username is None and address.password is None
+                and not address.path and not address.query and not address.fragment
+                and (port is None or 1 <= port <= 65535))
+    except ValueError:
+        return False

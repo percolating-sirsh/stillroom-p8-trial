@@ -56,7 +56,7 @@ def install_routes(app: FastAPI, journal: Journal) -> None:
 
     @app.post("/api/samples", response_model=list[Batch])
     def samples(s: Annotated[Journal, Depends(service)]) -> list[Batch]:
-        return [s.start(draft) for draft in sample_drafts()]
+        return [seed_sample(s, draft, index) for index, draft in enumerate(sample_drafts())]
 
 
 def sample_drafts() -> tuple[NewBatch, ...]:
@@ -68,3 +68,18 @@ def sample_drafts() -> tuple[NewBatch, ...]:
         NewBatch("sample-kombucha", "Sunday kombucha", "tea", date(2026, 12, 9), date(2026, 12, 14),
                  "Black tea · first batch", sample=True),
     )
+
+
+def seed_sample(journal: Journal, draft: NewBatch, index: int) -> Batch:
+    batch = journal.start(draft)
+    if batch.status == "finished":
+        return batch
+    observations = (
+        "Sample observation: More bubbles this morning. The caraway is coming through and the colour is a softer green.",
+        "Sample observation: A lovely warm colour. Moved the jar to the kitchen shelf so I remember to check on it.",
+        "Sample observation: A quiet start. Keeping a note of the tea and the date for next time.",
+    )
+    operation = "sample-observation-" + str(index)
+    if any(entry.id == operation for entry in batch.observations):
+        return batch
+    return journal.observe(batch.id, operation, observations[index])
