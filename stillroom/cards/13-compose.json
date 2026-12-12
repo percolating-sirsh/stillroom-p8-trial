@@ -1,0 +1,21 @@
+{
+ "accept": "The composed app persists a full workflow across process restart and binds to loopback.",
+ "after": [
+  "8-store",
+  "9-journal",
+  "10-web-api"
+ ],
+ "do": [
+  "Claim the card and read its interfaces and signed soft contracts.",
+  "Edit only through p8 open and p8 put; run p8 test for this module.",
+  "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+ ],
+ "id": "13-compose",
+ "module": "app",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "app"
+ ],
+ "title": "Run the complete local journal from one command"
+}
