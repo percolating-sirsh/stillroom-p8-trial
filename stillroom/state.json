@@ -4,8 +4,8 @@
    "agent": "web",
    "card": "12-web-journal",
    "claimed": 1797105879.026,
-   "last_sign_minutes_ago": 0.4,
-   "minutes_in_hand": 1.7,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 1.8,
    "minutes_left": null,
    "module": "web",
    "note": null,
@@ -21,8 +21,8 @@
    "agent": "codex",
    "card": "15-host-boundary",
    "claimed": 1797105979.908,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "contracts",
    "note": null,
@@ -37,13 +37,13 @@
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 5.1,
+   "minutes_ago": 5.2,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 5.2,
+   "minutes_ago": 5.3,
    "state": "finished"
   }
  ],
@@ -63,6 +63,6 @@
   "codex",
   "web"
  ],
- "written": 1797105980.0,
- "written_at": "2026-12-12 20:06:19 UTC"
+ "written": 1797105986.8,
+ "written_at": "2026-12-12 20:06:26 UTC"
 }
