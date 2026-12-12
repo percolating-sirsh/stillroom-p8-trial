@@ -5,7 +5,7 @@
    "card": "2-settings",
    "claimed": 1797101611.417,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.3,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -41,6 +41,6 @@
  "working": [
   "codex"
  ],
- "written": 1797101611.6,
- "written_at": "2026-12-12 18:53:31 UTC"
+ "written": 1797101629.3,
+ "written_at": "2026-12-12 18:53:49 UTC"
 }
