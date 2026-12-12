@@ -4,21 +4,25 @@
    "agent": "codex",
    "card": "6-acceptance",
    "claimed": 1797102358.614,
-   "last_sign_minutes_ago": 0.3,
-   "minutes_in_hand": 0.3,
+   "last_sign_minutes_ago": 51.3,
+   "minutes_in_hand": 51.3,
    "minutes_left": null,
    "module": "project",
    "note": null,
    "of": null,
    "reason": null,
-   "state": "working",
+   "state": "silent",
    "step": null,
    "surface": [
     "project"
    ]
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: 1 files of the module project were edited in place in the shared folder and never put: .p8/schematic.json. Its holder codex opens them as they stand: p8 open 6-acceptance <path>.",
+  "fault line: the card 6-acceptance has been in the hands of codex for 51 minutes, past the 10 of flow.card_minutes. Cut it smaller, or record what blocks it with p8 need.",
+  "fault line: the card 6-acceptance is in the hands of codex, with no sign from codex for 51 minutes, past the 10 of flow.card_minutes. Nothing says it is being worked on."
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
@@ -32,9 +36,7 @@
   "commit": "998349f7bb255d46f6971bbcd28b04a6e18500cd",
   "subject": "contracts: journal workflows are executable before implementation begins"
  },
- "working": [
-  "codex"
- ],
- "written": 1797102378.1,
- "written_at": "2026-12-12 19:06:18 UTC"
+ "working": [],
+ "written": 1797105435.2,
+ "written_at": "2026-12-12 19:57:15 UTC"
 }
