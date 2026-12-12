@@ -3,23 +3,16 @@
   {
    "agent": "codex",
    "card": "2-settings",
-   "claimed": 1797101611.417,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.5,
-   "minutes_left": null,
-   "module": "project",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "project"
-   ]
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card 3-soft-contracts is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 4-schematic is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 6-acceptance is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -38,9 +31,7 @@
   "commit": "41a27fb94c6b03dd89f66af7352070e668a9fb46",
   "subject": "project: founding retains the P8 Build defaults"
  },
- "working": [
-  "codex"
- ],
- "written": 1797101638.5,
- "written_at": "2026-12-12 18:53:58 UTC"
+ "working": [],
+ "written": 1797101639.1,
+ "written_at": "2026-12-12 18:53:59 UTC"
 }
