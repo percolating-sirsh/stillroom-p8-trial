@@ -4,8 +4,8 @@
    "agent": "web",
    "card": "12-web-journal",
    "claimed": 1797105879.026,
-   "last_sign_minutes_ago": 0.7,
-   "minutes_in_hand": 3.8,
+   "last_sign_minutes_ago": 1.3,
+   "minutes_in_hand": 4.4,
    "minutes_left": null,
    "module": "web",
    "note": "Checking create, observations, retry, lifecycle and mobile in the real browser",
@@ -21,15 +21,15 @@
    "agent": "codex",
    "card": "15-host-boundary",
    "claimed": 1797105979.908,
-   "last_sign_minutes_ago": 0.8,
-   "minutes_in_hand": 2.1,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 2.7,
    "minutes_left": null,
    "module": "contracts",
-   "note": null,
-   "of": null,
+   "note": "Regression and reference fake reject matching foreign Host/Origin; waiting for the implementation commit",
+   "of": 3,
    "reason": null,
    "state": "working",
-   "step": null,
+   "step": 2,
    "surface": [
     "contracts"
    ]
@@ -37,13 +37,13 @@
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 7.2,
+   "minutes_ago": 7.8,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 7.3,
+   "minutes_ago": 7.9,
    "state": "finished"
   }
  ],
@@ -56,13 +56,13 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "14bc565595092e2210c776966b73020546dbef72",
-  "subject": "card: Require a trusted local Host independently of Origin"
+  "commit": "ba281c28af074a41af6b42f7827161d351181342",
+  "subject": "web: people can keep a complete journal without losing failed saves"
  },
  "working": [
   "codex",
   "web"
  ],
- "written": 1797106107.2,
- "written_at": "2026-12-12 20:08:27 UTC"
+ "written": 1797106142.8,
+ "written_at": "2026-12-12 20:09:02 UTC"
 }
