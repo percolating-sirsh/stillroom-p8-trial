@@ -1,0 +1,25 @@
+{
+ "agents": [],
+ "faults": [
+  "fault line: 2 files of the module app were edited in place in the shared folder and never put: stillroom/__init__.py, stillroom/app.py. Nobody holds it.",
+  "fault line: 3 files of the module contracts were edited in place in the shared folder and never put: fakes/__init__.py, tests/__init__.py, tests/util.py. Nobody holds it.",
+  "fault line: 23 files of the module project were edited in place in the shared folder and never put: .gitignore, .p8/config.json, .p8/contracts/design/README.md and 20 more. Nobody holds it.",
+  "fault line: the card 1-brief is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+ ],
+ "needs_unclaimed": {
+  "count": 0,
+  "oldest_minutes": null
+ },
+ "open_unheld": [
+  "1-brief"
+ ],
+ "project": "stillroom",
+ "trunk": {
+  "build": null,
+  "commit": null,
+  "subject": null
+ },
+ "working": [],
+ "written": 1797101500.2,
+ "written_at": "2026-12-12 18:51:40 UTC"
+}
