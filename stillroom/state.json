@@ -3,23 +3,12 @@
   {
    "agent": "codex",
    "card": "6-acceptance",
-   "claimed": 1797102358.614,
-   "last_sign_minutes_ago": 0.7,
-   "minutes_in_hand": 52.5,
-   "minutes_left": null,
-   "module": "project",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "project"
-   ]
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card 6-acceptance has been in the hands of codex for 52 minutes, past the 10 of flow.card_minutes. Cut it smaller, or record what blocks it with p8 need."
+  "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -34,9 +23,7 @@
   "commit": "d558d1df86c79f6ae011f14f41b4d183c4fabff9",
   "subject": "project: sirsh accepts Stillroom\u2019s founding"
  },
- "working": [
-  "codex"
- ],
- "written": 1797105507.9,
- "written_at": "2026-12-12 19:58:27 UTC"
+ "working": [],
+ "written": 1797105508.3,
+ "written_at": "2026-12-12 19:58:28 UTC"
 }
