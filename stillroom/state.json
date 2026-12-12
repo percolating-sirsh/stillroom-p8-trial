@@ -3,23 +3,15 @@
   {
    "agent": "codex",
    "card": "3-soft-contracts",
-   "claimed": 1797101643.714,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 5.1,
-   "minutes_left": null,
-   "module": "project",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "project"
-   ]
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card 4-schematic is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 6-acceptance is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -37,9 +29,7 @@
   "commit": "5e28f8ce927fbfc2ce693f462b24dd3cb61dc5e8",
   "subject": "design: Stillroom has a tactile shelf and a calm observation journal"
  },
- "working": [
-  "codex"
- ],
- "written": 1797101949.4,
- "written_at": "2026-12-12 18:59:09 UTC"
+ "working": [],
+ "written": 1797101950.3,
+ "written_at": "2026-12-12 18:59:10 UTC"
 }
