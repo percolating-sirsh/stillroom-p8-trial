@@ -2,8 +2,8 @@
  "accept": "The public HTTP contract rejects matching foreign Host and Origin values for reads and writes.",
  "id": "15-host-boundary",
  "module": "contracts",
- "owner": null,
- "status": "open",
+ "owner": "codex",
+ "status": "doing",
  "surface": [
   "contracts"
  ],
