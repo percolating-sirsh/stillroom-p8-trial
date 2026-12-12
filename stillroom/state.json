@@ -4,8 +4,8 @@
    "agent": "web",
    "card": "11-web-shelf",
    "claimed": 1797105692.243,
-   "last_sign_minutes_ago": 1.4,
-   "minutes_in_hand": 1.4,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 1.8,
    "minutes_left": null,
    "module": "web",
    "note": "Adapting the accepted shelf to real batch snapshots",
@@ -21,8 +21,8 @@
    "agent": "codex",
    "card": "13-compose",
    "claimed": 1797105717.653,
-   "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 1.0,
+   "last_sign_minutes_ago": 0.5,
+   "minutes_in_hand": 1.4,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -37,13 +37,13 @@
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 1.7,
+   "minutes_ago": 2.1,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 1.9,
+   "minutes_ago": 2.2,
    "state": "finished"
   }
  ],
@@ -63,6 +63,6 @@
   "codex",
   "web"
  ],
- "written": 1797105778.5,
- "written_at": "2026-12-12 20:02:58 UTC"
+ "written": 1797105799.8,
+ "written_at": "2026-12-12 20:03:19 UTC"
 }
