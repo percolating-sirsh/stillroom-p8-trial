@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "5-interfaces",
    "claimed": 1797102011.454,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 5.6,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 5.7,
    "minutes_left": null,
    "module": "project",
    "note": "Typing storage, journal and HTTP contracts with executable fakes",
@@ -43,6 +43,6 @@
  "working": [
   "codex"
  ],
- "written": 1797102350.4,
- "written_at": "2026-12-12 19:05:50 UTC"
+ "written": 1797102351.1,
+ "written_at": "2026-12-12 19:05:51 UTC"
 }
