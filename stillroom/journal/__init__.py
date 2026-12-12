@@ -1,0 +1,1 @@
+"""Journal contract namespace."""
