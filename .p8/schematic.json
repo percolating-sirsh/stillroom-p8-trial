@@ -5,6 +5,45 @@
   "status": "draft, not signed off",
   "modules": [
     {
+      "id": "store",
+      "name": "Durable batch snapshots (SQLite)",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "STO",
+      "table": null,
+      "homes": [
+        "stillroom/store/_impl",
+        "tests/store"
+      ],
+      "files": []
+    },
+    {
+      "id": "journal",
+      "name": "Batch and observation workflows",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "JOU",
+      "table": null,
+      "homes": [
+        "stillroom/journal/_impl",
+        "tests/journal"
+      ],
+      "files": []
+    },
+    {
+      "id": "web",
+      "name": "HTTP API and browser experience",
+      "layer": "domain",
+      "tier": null,
+      "prefix": "WEB",
+      "table": null,
+      "homes": [
+        "stillroom/web/_impl",
+        "tests/web"
+      ],
+      "files": []
+    },
+    {
       "id": "contracts",
       "name": "Contracts",
       "layer": "group",
@@ -15,6 +54,15 @@
         "fakes"
       ],
       "files": [
+        "stillroom/store/__init__.py",
+        "stillroom/store/interface.py",
+        "stillroom/journal/__init__.py",
+        "stillroom/journal/interface.py",
+        "stillroom/web/__init__.py",
+        "stillroom/web/interface.py",
+        "tests/store/test_contract.py",
+        "tests/journal/test_contract.py",
+        "tests/web/test_contract.py",
         "tests/__init__.py",
         "tests/util.py"
       ]
@@ -27,11 +75,13 @@
       "prefix": "ACC",
       "table": null,
       "homes": [
-        "tests/acceptance"
+        "tests/acceptance",
+        "scripts"
       ],
       "files": [
         "stillroom/__init__.py",
-        "stillroom/app.py"
+        "stillroom/app.py",
+        "requirements.txt"
       ]
     },
     {
@@ -43,15 +93,42 @@
       "table": null,
       "homes": [
         ".p8",
-        "tests/project"
+        "tests/project",
+        ".github"
       ],
       "files": [
         ".gitignore",
-        "README.md"
+        "README.md",
+        "pyproject.toml"
       ]
     }
   ],
-  "arrows": [],
+  "arrows": [
+    [
+      "journal",
+      "store"
+    ],
+    [
+      "web",
+      "journal"
+    ],
+    [
+      "web",
+      "store"
+    ],
+    [
+      "app",
+      "store"
+    ],
+    [
+      "app",
+      "journal"
+    ],
+    [
+      "app",
+      "web"
+    ]
+  ],
   "cards": [
     {
       "id": "1-brief",
@@ -138,7 +215,10 @@
       "module": "project",
       "title": "Write the hard contracts: an interface, a fake and a contract test for each module",
       "surface": [
-        "contracts"
+        "contracts",
+        "store",
+        "journal",
+        "web"
       ],
       "do": [
         "p8 claim 5-interfaces --agent <you>",
