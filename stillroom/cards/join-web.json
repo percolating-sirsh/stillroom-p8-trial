@@ -2,7 +2,7 @@
  "id": "join-web",
  "module": "app",
  "owner": "journal",
- "status": "doing",
+ "status": "done",
  "surface": [
   "app"
  ],

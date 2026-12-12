@@ -20,19 +20,8 @@
   {
    "agent": "journal",
    "card": "join-web",
-   "claimed": 1797106198.286,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.5,
-   "minutes_left": null,
-   "module": "app",
-   "note": "Checking foreign Host and matching Origin on composed reads and writes",
-   "of": 2,
-   "reason": null,
-   "state": "working",
-   "step": 1,
-   "surface": [
-    "app"
-   ]
+   "minutes_ago": 0.0,
+   "state": "finished"
   },
   {
    "agent": "store",
@@ -60,9 +49,8 @@
   "subject": "app: forged matching Host and Origin cannot reach the persistent journal"
  },
  "working": [
-  "codex",
-  "journal"
+  "codex"
  ],
- "written": 1797106230.2,
+ "written": 1797106230.8,
  "written_at": "2026-12-12 20:10:30 UTC"
 }
