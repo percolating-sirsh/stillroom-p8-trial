@@ -4,7 +4,7 @@
    "agent": "codex",
    "card": "15-host-boundary",
    "claimed": 1797105979.908,
-   "last_sign_minutes_ago": 0.6,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 3.2,
    "minutes_left": null,
    "module": "contracts",
@@ -53,6 +53,6 @@
  "working": [
   "codex"
  ],
- "written": 1797106174.2,
+ "written": 1797106174.8,
  "written_at": "2026-12-12 20:09:34 UTC"
 }
