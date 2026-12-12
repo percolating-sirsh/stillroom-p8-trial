@@ -21,8 +21,8 @@
    "agent": "store",
    "card": "8-store",
    "claimed": 1797105574.3,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.7,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.8,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -38,7 +38,7 @@
    "agent": "journal",
    "card": "9-journal",
    "claimed": 1797105583.884,
-   "last_sign_minutes_ago": 0.2,
+   "last_sign_minutes_ago": 0.3,
    "minutes_in_hand": 0.6,
    "minutes_left": null,
    "module": "journal",
@@ -75,6 +75,6 @@
   "store",
   "web"
  ],
- "written": 1797105618.6,
- "written_at": "2026-12-12 20:00:18 UTC"
+ "written": 1797105621.6,
+ "written_at": "2026-12-12 20:00:21 UTC"
 }
