@@ -2,28 +2,37 @@
  "agents": [
   {
    "agent": "codex",
-   "card": "6-acceptance",
-   "minutes_ago": 0.0,
-   "state": "finished"
+   "card": "7-first-cards",
+   "claimed": 1797105511.461,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "project",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "project"
+   ]
   }
  ],
- "faults": [
-  "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
- "open_unheld": [
-  "7-first-cards"
- ],
+ "open_unheld": [],
  "project": "stillroom",
  "trunk": {
   "build": null,
   "commit": "d558d1df86c79f6ae011f14f41b4d183c4fabff9",
   "subject": "project: sirsh accepts Stillroom\u2019s founding"
  },
- "working": [],
- "written": 1797105508.3,
- "written_at": "2026-12-12 19:58:28 UTC"
+ "working": [
+  "codex"
+ ],
+ "written": 1797105511.5,
+ "written_at": "2026-12-12 19:58:31 UTC"
 }
