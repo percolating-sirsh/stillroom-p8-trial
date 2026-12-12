@@ -2,32 +2,42 @@
  "agents": [
   {
    "agent": "codex",
-   "card": "15-host-boundary",
-   "minutes_ago": 0.0,
-   "state": "finished"
+   "card": "14-publish",
+   "claimed": 1797106198.135,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "project",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "project"
+   ]
   },
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 8.4,
+   "minutes_ago": 8.7,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 8.5,
+   "minutes_ago": 8.9,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "12-web-journal",
-   "minutes_ago": 0.5,
+   "minutes_ago": 0.9,
    "state": "finished"
   }
  ],
  "faults": [
-  "fault line: the card join-web is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 14-publish waited on 12-web-journal, 13-compose and all of them are done. Take it up again: p8 claim 14-publish --agent <agent>"
+  "fault line: the card join-web is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -42,7 +52,9 @@
   "commit": "226cca9dccecb6b3626378dca306f94252284b29",
   "subject": "contracts: local HTTP access rejects foreign hosts independently of origins"
  },
- "working": [],
- "written": 1797106179.8,
- "written_at": "2026-12-12 20:09:39 UTC"
+ "working": [
+  "codex"
+ ],
+ "written": 1797106198.2,
+ "written_at": "2026-12-12 20:09:58 UTC"
 }
