@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "15-host-boundary",
    "claimed": 1797105979.908,
-   "last_sign_minutes_ago": 0.3,
-   "minutes_in_hand": 3.0,
+   "last_sign_minutes_ago": 0.6,
+   "minutes_in_hand": 3.2,
    "minutes_left": null,
    "module": "contracts",
    "note": "Regression and reference fake reject matching foreign Host/Origin; waiting for the implementation commit",
@@ -20,19 +20,19 @@
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 8.1,
+   "minutes_ago": 8.3,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 8.2,
+   "minutes_ago": 8.5,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "12-web-journal",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.5,
    "state": "finished"
   }
  ],
@@ -47,12 +47,12 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "ba281c28af074a41af6b42f7827161d351181342",
-  "subject": "web: people can keep a complete journal without losing failed saves"
+  "commit": "226cca9dccecb6b3626378dca306f94252284b29",
+  "subject": "contracts: local HTTP access rejects foreign hosts independently of origins"
  },
  "working": [
   "codex"
  ],
- "written": 1797106159.6,
- "written_at": "2026-12-12 20:09:19 UTC"
+ "written": 1797106174.2,
+ "written_at": "2026-12-12 20:09:34 UTC"
 }
