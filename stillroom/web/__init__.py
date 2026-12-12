@@ -1,0 +1,1 @@
+"""Web contract namespace."""

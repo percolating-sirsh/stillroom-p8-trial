@@ -1,0 +1,1 @@
+"""Store contract verification namespace."""
