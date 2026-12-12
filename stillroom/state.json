@@ -1,9 +1,26 @@
 {
  "agents": [
   {
+   "agent": "store",
+   "card": "8-store",
+   "claimed": 1797105574.3,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "store",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "store"
+   ]
+  },
+  {
    "agent": "codex",
    "card": "7-first-cards",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.4,
    "state": "finished"
   }
  ],
@@ -13,7 +30,6 @@
   "fault line: the card 12-web-journal is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card 13-compose is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card 14-publish is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 8-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card 9-journal is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -26,7 +42,6 @@
   "12-web-journal",
   "13-compose",
   "14-publish",
-  "8-store",
   "9-journal"
  ],
  "project": "stillroom",
@@ -35,7 +50,9 @@
   "commit": "0073295be642928ff62a85ed02f36d784a0d4886",
   "subject": "project: implementation is divided into independently owned milestones"
  },
- "working": [],
- "written": 1797105548.8,
- "written_at": "2026-12-12 19:59:08 UTC"
+ "working": [
+  "store"
+ ],
+ "written": 1797105574.4,
+ "written_at": "2026-12-12 19:59:34 UTC"
 }
