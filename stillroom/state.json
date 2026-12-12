@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "14-publish",
    "claimed": 1797106198.135,
-   "last_sign_minutes_ago": 0.3,
-   "minutes_in_hand": 0.3,
+   "last_sign_minutes_ago": 0.4,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -21,8 +21,8 @@
    "agent": "journal",
    "card": "join-web",
    "claimed": 1797106198.286,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.3,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "app",
    "note": "Checking foreign Host and matching Origin on composed reads and writes",
@@ -63,6 +63,6 @@
   "codex",
   "journal"
  ],
- "written": 1797106218.3,
- "written_at": "2026-12-12 20:10:18 UTC"
+ "written": 1797106221.4,
+ "written_at": "2026-12-12 20:10:21 UTC"
 }
