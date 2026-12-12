@@ -3,19 +3,8 @@
   {
    "agent": "codex",
    "card": "15-host-boundary",
-   "claimed": 1797105979.908,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 3.3,
-   "minutes_left": null,
-   "module": "contracts",
-   "note": "Regression and reference fake reject matching foreign Host/Origin; waiting for the implementation commit",
-   "of": 3,
-   "reason": null,
-   "state": "working",
-   "step": 2,
-   "surface": [
-    "contracts"
-   ]
+   "minutes_ago": 0.0,
+   "state": "finished"
   },
   {
    "agent": "journal",
@@ -53,9 +42,7 @@
   "commit": "226cca9dccecb6b3626378dca306f94252284b29",
   "subject": "contracts: local HTTP access rejects foreign hosts independently of origins"
  },
- "working": [
-  "codex"
- ],
- "written": 1797106179.0,
+ "working": [],
+ "written": 1797106179.8,
  "written_at": "2026-12-12 20:09:39 UTC"
 }

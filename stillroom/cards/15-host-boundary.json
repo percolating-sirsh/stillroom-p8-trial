@@ -3,7 +3,7 @@
  "id": "15-host-boundary",
  "module": "contracts",
  "owner": "codex",
- "status": "doing",
+ "status": "done",
  "surface": [
   "contracts"
  ],
