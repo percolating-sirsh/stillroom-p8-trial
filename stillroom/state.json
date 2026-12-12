@@ -3,25 +3,25 @@
   {
    "agent": "codex",
    "card": "13-compose",
-   "minutes_ago": 0.2,
+   "minutes_ago": 0.8,
    "state": "finished"
   },
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 2.3,
+   "minutes_ago": 2.9,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 2.4,
+   "minutes_ago": 3.0,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "11-web-shelf",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.6,
    "state": "finished"
   }
  ],
@@ -40,6 +40,6 @@
   "subject": "web: the illustrated shelf reads and filters real saved batches"
  },
  "working": [],
- "written": 1797105811.9,
- "written_at": "2026-12-12 20:03:31 UTC"
+ "written": 1797105848.2,
+ "written_at": "2026-12-12 20:04:08 UTC"
 }
