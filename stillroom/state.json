@@ -4,41 +4,50 @@
    "agent": "web",
    "card": "11-web-shelf",
    "claimed": 1797105692.243,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.4,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "web",
-   "note": null,
-   "of": null,
+   "note": "Adapting the accepted shelf to real batch snapshots",
+   "of": 3,
    "reason": null,
    "state": "working",
-   "step": null,
+   "step": 1,
    "surface": [
     "web"
    ]
   },
   {
    "agent": "codex",
-   "card": "7-first-cards",
-   "minutes_ago": 2.4,
-   "state": "finished"
+   "card": "13-compose",
+   "claimed": 1797105717.653,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "app",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "app"
+   ]
   },
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.7,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 0.4,
+   "minutes_ago": 0.8,
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card 13-compose waited on 8-store, 9-journal, 10-web-api and all of them are done. Take it up again: p8 claim 13-compose --agent <agent>"
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
@@ -51,8 +60,9 @@
   "subject": "web: validated HTTP workflows preserve journal semantics"
  },
  "working": [
+  "codex",
   "web"
  ],
- "written": 1797105692.3,
- "written_at": "2026-12-12 20:01:32 UTC"
+ "written": 1797105717.8,
+ "written_at": "2026-12-12 20:01:57 UTC"
 }

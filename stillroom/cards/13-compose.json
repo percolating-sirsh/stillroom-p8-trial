@@ -12,16 +12,12 @@
  ],
  "id": "13-compose",
  "module": "app",
- "owner": null,
- "status": "waiting",
+ "owner": "codex",
+ "resumed": 1797105717.6270452,
+ "status": "doing",
  "surface": [
   "app"
  ],
  "title": "Run the complete local journal from one command",
- "waits_on": [
-  "8-store",
-  "9-journal",
-  "10-web-api"
- ],
  "waits_why": "Composition joins built modules"
 }
