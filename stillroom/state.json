@@ -4,8 +4,8 @@
    "agent": "web",
    "card": "10-web-api",
    "claimed": 1797105597.195,
-   "last_sign_minutes_ago": 0.2,
-   "minutes_in_hand": 0.2,
+   "last_sign_minutes_ago": 0.4,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "web",
    "note": null,
@@ -21,8 +21,8 @@
    "agent": "store",
    "card": "8-store",
    "claimed": 1797105574.3,
-   "last_sign_minutes_ago": 0.6,
-   "minutes_in_hand": 0.6,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.7,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -38,8 +38,8 @@
    "agent": "journal",
    "card": "9-journal",
    "claimed": 1797105583.884,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.4,
+   "last_sign_minutes_ago": 0.2,
+   "minutes_in_hand": 0.6,
    "minutes_left": null,
    "module": "journal",
    "note": "Implementing validated batch changes and safe retries",
@@ -54,7 +54,7 @@
   {
    "agent": "codex",
    "card": "7-first-cards",
-   "minutes_ago": 1.0,
+   "minutes_ago": 1.2,
    "state": "finished"
   }
  ],
@@ -75,6 +75,6 @@
   "store",
   "web"
  ],
- "written": 1797105607.9,
- "written_at": "2026-12-12 20:00:07 UTC"
+ "written": 1797105618.6,
+ "written_at": "2026-12-12 20:00:18 UTC"
 }
