@@ -1,0 +1,19 @@
+{
+ "accept": "A person creates a batch, writes an observation, reschedules and finishes/reopens without losing input on save failure.",
+ "after": [
+  "11-web-shelf"
+ ],
+ "do": [
+  "Claim the card and read its interfaces and signed soft contracts.",
+  "Edit only through p8 open and p8 put; run p8 test for this module.",
+  "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+ ],
+ "id": "12-web-journal",
+ "module": "web",
+ "owner": null,
+ "status": "open",
+ "surface": [
+  "web"
+ ],
+ "title": "Write observations and start batches from the browser"
+}

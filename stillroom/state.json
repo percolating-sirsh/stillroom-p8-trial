@@ -21,6 +21,7 @@
  "faults": [
   "fault line: the card 10-web-api is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card 11-web-shelf is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 12-web-journal is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card 8-store is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card 9-journal is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -31,6 +32,7 @@
  "open_unheld": [
   "10-web-api",
   "11-web-shelf",
+  "12-web-journal",
   "8-store",
   "9-journal"
  ],
@@ -43,6 +45,6 @@
  "working": [
   "codex"
  ],
- "written": 1797105540.4,
+ "written": 1797105540.8,
  "written_at": "2026-12-12 19:59:00 UTC"
 }
