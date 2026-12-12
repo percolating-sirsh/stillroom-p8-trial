@@ -4,7 +4,7 @@
    "agent": "codex",
    "card": "4-schematic",
    "claimed": 1797101954.45,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 0.6,
    "minutes_left": null,
    "module": "project",
@@ -43,6 +43,6 @@
  "working": [
   "codex"
  ],
- "written": 1797101990.1,
- "written_at": "2026-12-12 18:59:50 UTC"
+ "written": 1797101993.1,
+ "written_at": "2026-12-12 18:59:53 UTC"
 }
