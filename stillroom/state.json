@@ -4,7 +4,7 @@
    "agent": "web",
    "card": "11-web-shelf",
    "claimed": 1797105692.243,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 1.8,
    "minutes_left": null,
    "module": "web",
@@ -51,6 +51,6 @@
  "working": [
   "web"
  ],
- "written": 1797105802.3,
+ "written": 1797105802.9,
  "written_at": "2026-12-12 20:03:22 UTC"
 }
