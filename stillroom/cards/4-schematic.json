@@ -1,0 +1,23 @@
+{
+ "accept": "Done when p8 who <path> names one module for every file, so each contract has a home.",
+ "do": [
+  "p8 claim 4-schematic --agent <you>",
+  "A file you write by hand is edited through the tool: p8 open 4-schematic <path> --agent <you> says where its copy is, you edit the copy, and p8 put 4-schematic --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+  "Decide the modules: the few parts the product is made of, each small enough for one agent.",
+  "p8 init . --modules <a,b,c> adds them to .p8/schematic.json, each with its two folders and its contract stub, and gives the card 5-interfaces those modules. No pattern is written anywhere: every file has exactly one module.",
+  "Add the arrows by hand in .p8/schematic.json: \"arrows\": [[\"orders\", \"store\"]] says orders may use store. Nothing may import across a missing arrow.",
+  "p8 check must answer: schematic and imports agree. Then p8 init-board, so the board follows the schematic.",
+  "Commit with --leave-unowned: this commit is the schematic alone. The stubs init wrote belong to the next card.",
+  "p8 commit 4-schematic --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+  "p8 done 4-schematic --agent <you>"
+ ],
+ "id": "4-schematic",
+ "module": "project",
+ "owner": null,
+ "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+ "status": "open",
+ "surface": [
+  "project"
+ ],
+ "title": "Draw the modules, the arrows between them and who owns each file"
+}

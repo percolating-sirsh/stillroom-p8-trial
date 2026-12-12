@@ -6,7 +6,8 @@
   "fault line: 23 files of the module project were edited in place in the shared folder and never put: .gitignore, .p8/config.json, .p8/contracts/design/README.md and 20 more. Nobody holds it.",
   "fault line: the card 1-brief is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card 2-settings is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 3-soft-contracts is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card 3-soft-contracts is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: the card 4-schematic is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
@@ -15,7 +16,8 @@
  "open_unheld": [
   "1-brief",
   "2-settings",
-  "3-soft-contracts"
+  "3-soft-contracts",
+  "4-schematic"
  ],
  "project": "stillroom",
  "trunk": {
@@ -24,6 +26,6 @@
   "subject": null
  },
  "working": [],
- "written": 1797101501.5,
- "written_at": "2026-12-12 18:51:41 UTC"
+ "written": 1797101502.1,
+ "written_at": "2026-12-12 18:51:42 UTC"
 }
