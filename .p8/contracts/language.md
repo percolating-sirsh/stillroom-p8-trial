@@ -1,6 +1,6 @@
 # Stillroom language
 
-Not signed off. Presented for named acceptance at founding card six.
+Signed off by sirsh on 2026-12-12.
 
 | Word | Meaning |
 | --- | --- |
