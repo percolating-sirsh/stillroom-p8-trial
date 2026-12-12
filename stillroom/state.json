@@ -32,7 +32,7 @@
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 0.1,
+   "minutes_ago": 0.2,
    "state": "finished"
   }
  ],
@@ -45,12 +45,12 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "5955395d379d1a02f9dcd4cb29d731c090329dcb",
-  "subject": "journal: batch observations and lifecycle changes are safe to retry"
+  "commit": "dd731ee205a70cd51cd877af301b511ef1b271d0",
+  "subject": "web: validated HTTP workflows preserve journal semantics"
  },
  "working": [
   "web"
  ],
- "written": 1797105674.8,
- "written_at": "2026-12-12 20:01:14 UTC"
+ "written": 1797105677.7,
+ "written_at": "2026-12-12 20:01:17 UTC"
 }
