@@ -1,33 +1,42 @@
 {
  "agents": [
   {
+   "agent": "web",
+   "card": "12-web-journal",
+   "claimed": 1797105879.026,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "web",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "web"
+   ]
+  },
+  {
    "agent": "codex",
    "card": "13-compose",
-   "minutes_ago": 1.0,
+   "minutes_ago": 1.3,
    "state": "finished"
   },
   {
    "agent": "journal",
    "card": "9-journal",
-   "minutes_ago": 3.1,
+   "minutes_ago": 3.4,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 3.2,
-   "state": "finished"
-  },
-  {
-   "agent": "web",
-   "card": "11-web-shelf",
-   "minutes_ago": 0.8,
+   "minutes_ago": 3.5,
    "state": "finished"
   }
  ],
- "faults": [
-  "fault line: the card 12-web-journal waited on 11-web-shelf and all of them are done. Take it up again: p8 claim 12-web-journal --agent <agent>"
- ],
+ "faults": [],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
@@ -39,7 +48,9 @@
   "commit": "ac0d53ad6e2dc72c37a4503d76e09d5711da262f",
   "subject": "web: the illustrated shelf reads and filters real saved batches"
  },
- "working": [],
- "written": 1797105861.4,
- "written_at": "2026-12-12 20:04:21 UTC"
+ "working": [
+  "web"
+ ],
+ "written": 1797105879.1,
+ "written_at": "2026-12-12 20:04:39 UTC"
 }
