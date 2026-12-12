@@ -4,7 +4,7 @@
    "agent": "web",
    "card": "10-web-api",
    "claimed": 1797105597.195,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 1.2,
    "minutes_left": null,
    "module": "web",
@@ -21,7 +21,7 @@
    "agent": "journal",
    "card": "9-journal",
    "claimed": 1797105583.884,
-   "last_sign_minutes_ago": 0.0,
+   "last_sign_minutes_ago": 0.1,
    "minutes_in_hand": 1.4,
    "minutes_left": null,
    "module": "journal",
@@ -43,7 +43,7 @@
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.1,
    "state": "finished"
   }
  ],
@@ -56,13 +56,13 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "a56297a3ce09872d1f38effab8bd9791a72ebf0a",
-  "subject": "store: SQLite commits complete batch journals and rejects stale writers"
+  "commit": "5955395d379d1a02f9dcd4cb29d731c090329dcb",
+  "subject": "journal: batch observations and lifecycle changes are safe to retry"
  },
  "working": [
   "journal",
   "web"
  ],
- "written": 1797105667.6,
- "written_at": "2026-12-12 20:01:07 UTC"
+ "written": 1797105670.8,
+ "written_at": "2026-12-12 20:01:10 UTC"
 }
