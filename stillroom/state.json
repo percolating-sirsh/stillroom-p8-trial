@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "web",
-   "card": "10-web-api",
-   "claimed": 1797105597.195,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 1.4,
-   "minutes_left": null,
-   "module": "web",
-   "note": null,
-   "of": null,
-   "reason": null,
-   "state": "working",
-   "step": null,
-   "surface": [
-    "web"
-   ]
-  },
-  {
    "agent": "codex",
    "card": "7-first-cards",
    "minutes_ago": 2.2,
@@ -34,9 +17,18 @@
    "card": "8-store",
    "minutes_ago": 0.3,
    "state": "finished"
+  },
+  {
+   "agent": "web",
+   "card": "10-web-api",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card 11-web-shelf waited on 10-web-api and all of them are done. Take it up again: p8 claim 11-web-shelf --agent <agent>",
+  "fault line: the card 13-compose waited on 8-store, 9-journal, 10-web-api and all of them are done. Take it up again: p8 claim 13-compose --agent <agent>"
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
@@ -48,9 +40,7 @@
   "commit": "dd731ee205a70cd51cd877af301b511ef1b271d0",
   "subject": "web: validated HTTP workflows preserve journal semantics"
  },
- "working": [
-  "web"
- ],
- "written": 1797105681.9,
- "written_at": "2026-12-12 20:01:21 UTC"
+ "working": [],
+ "written": 1797105682.5,
+ "written_at": "2026-12-12 20:01:22 UTC"
 }
