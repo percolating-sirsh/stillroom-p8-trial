@@ -21,7 +21,7 @@
    "agent": "store",
    "card": "8-store",
    "claimed": 1797105574.3,
-   "last_sign_minutes_ago": 0.1,
+   "last_sign_minutes_ago": 0.0,
    "minutes_in_hand": 1.5,
    "minutes_left": null,
    "module": "store",
@@ -75,6 +75,6 @@
   "store",
   "web"
  ],
- "written": 1797105662.6,
- "written_at": "2026-12-12 20:01:02 UTC"
+ "written": 1797105663.2,
+ "written_at": "2026-12-12 20:01:03 UTC"
 }
