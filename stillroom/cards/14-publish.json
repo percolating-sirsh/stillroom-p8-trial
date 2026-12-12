@@ -12,9 +12,14 @@
  "id": "14-publish",
  "module": "project",
  "owner": null,
- "status": "open",
+ "status": "waiting",
  "surface": [
   "project"
  ],
- "title": "Publish the approved design preview and reproducible setup"
+ "title": "Publish the approved design preview and reproducible setup",
+ "waits_on": [
+  "12-web-journal",
+  "13-compose"
+ ],
+ "waits_why": "Publish after complete user workflows"
 }
