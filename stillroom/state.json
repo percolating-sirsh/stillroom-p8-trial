@@ -1,23 +1,6 @@
 {
  "agents": [
   {
-   "agent": "web",
-   "card": "11-web-shelf",
-   "claimed": 1797105692.243,
-   "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 2.0,
-   "minutes_left": null,
-   "module": "web",
-   "note": "Adapting the accepted shelf to real batch snapshots",
-   "of": 3,
-   "reason": null,
-   "state": "working",
-   "step": 1,
-   "surface": [
-    "web"
-   ]
-  },
-  {
    "agent": "codex",
    "card": "13-compose",
    "minutes_ago": 0.2,
@@ -34,9 +17,17 @@
    "card": "8-store",
    "minutes_ago": 2.4,
    "state": "finished"
+  },
+  {
+   "agent": "web",
+   "card": "11-web-shelf",
+   "minutes_ago": 0.0,
+   "state": "finished"
   }
  ],
- "faults": [],
+ "faults": [
+  "fault line: the card 12-web-journal waited on 11-web-shelf and all of them are done. Take it up again: p8 claim 12-web-journal --agent <agent>"
+ ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
@@ -48,9 +39,7 @@
   "commit": "9ac1f3a9a783a9d3cf0196d228836436541562c3",
   "subject": "web: the illustrated shelf reads and filters real saved batches"
  },
- "working": [
-  "web"
- ],
- "written": 1797105811.4,
+ "working": [],
+ "written": 1797105811.9,
  "written_at": "2026-12-12 20:03:31 UTC"
 }
