@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "1-brief",
    "claimed": 1797101547.098,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.9,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 1.0,
    "minutes_left": null,
    "module": "project",
    "note": "Brief written; isolated Python 3.12 selected",
@@ -42,6 +42,6 @@
  "working": [
   "codex"
  ],
- "written": 1797101602.2,
- "written_at": "2026-12-12 18:53:22 UTC"
+ "written": 1797101605.7,
+ "written_at": "2026-12-12 18:53:25 UTC"
 }
