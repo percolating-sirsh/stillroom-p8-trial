@@ -8,8 +8,8 @@
  ],
  "id": "9-journal",
  "module": "journal",
- "owner": null,
- "status": "open",
+ "owner": "journal",
+ "status": "doing",
  "surface": [
   "journal"
  ],
