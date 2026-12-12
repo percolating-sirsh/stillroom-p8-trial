@@ -4,7 +4,7 @@
    "agent": "web",
    "card": "11-web-shelf",
    "claimed": 1797105692.243,
-   "last_sign_minutes_ago": 1.1,
+   "last_sign_minutes_ago": 1.2,
    "minutes_in_hand": 1.2,
    "minutes_left": null,
    "module": "web",
@@ -21,8 +21,8 @@
    "agent": "codex",
    "card": "13-compose",
    "claimed": 1797105717.653,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.7,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.8,
    "minutes_left": null,
    "module": "app",
    "note": null,
@@ -43,7 +43,7 @@
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 1.6,
+   "minutes_ago": 1.7,
    "state": "finished"
   }
  ],
@@ -56,13 +56,13 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "dd731ee205a70cd51cd877af301b511ef1b271d0",
-  "subject": "web: validated HTTP workflows preserve journal semantics"
+  "commit": "8a152339b0c0407a87ad6809cba5671e15f0f100",
+  "subject": "app: a local journal survives a complete workflow and application restart"
  },
  "working": [
   "codex",
   "web"
  ],
- "written": 1797105762.2,
- "written_at": "2026-12-12 20:02:42 UTC"
+ "written": 1797105766.5,
+ "written_at": "2026-12-12 20:02:46 UTC"
 }
