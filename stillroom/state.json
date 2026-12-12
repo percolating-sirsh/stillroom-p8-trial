@@ -4,15 +4,15 @@
    "agent": "codex",
    "card": "5-interfaces",
    "claimed": 1797102011.454,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.4,
+   "last_sign_minutes_ago": 0.6,
+   "minutes_in_hand": 1.0,
    "minutes_left": null,
    "module": "project",
-   "note": null,
-   "of": null,
+   "note": "Typing storage, journal and HTTP contracts with executable fakes",
+   "of": 8,
    "reason": null,
    "state": "working",
-   "step": null,
+   "step": 3,
    "surface": [
     "contracts",
     "store",
@@ -47,6 +47,6 @@
  "working": [
   "codex"
  ],
- "written": 1797102037.1,
- "written_at": "2026-12-12 19:00:37 UTC"
+ "written": 1797102073.8,
+ "written_at": "2026-12-12 19:01:13 UTC"
 }
