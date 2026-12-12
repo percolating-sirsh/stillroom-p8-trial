@@ -2,17 +2,30 @@
  "agents": [
   {
    "agent": "codex",
-   "card": "4-schematic",
-   "minutes_ago": 0.0,
-   "state": "finished"
+   "card": "5-interfaces",
+   "claimed": 1797102011.454,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "project",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "contracts",
+    "store",
+    "journal",
+    "web"
+   ]
   }
  ],
  "faults": [
-  "fault line: 9 files of the module contracts were edited in place in the shared folder and never put: stillroom/journal/__init__.py, stillroom/journal/interface.py, stillroom/store/__init__.py and 6 more. Nobody holds it.",
-  "fault line: 1 files of the module journal were edited in place in the shared folder and never put: tests/journal/__init__.py. Nobody holds it.",
-  "fault line: 1 files of the module store were edited in place in the shared folder and never put: tests/store/__init__.py. Nobody holds it.",
-  "fault line: 1 files of the module web were edited in place in the shared folder and never put: tests/web/__init__.py. Nobody holds it.",
-  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
+  "fault line: 9 files of the module contracts were edited in place in the shared folder and never put: stillroom/journal/__init__.py, stillroom/journal/interface.py, stillroom/store/__init__.py and 6 more. Its holder codex opens them as they stand: p8 open 5-interfaces <path>.",
+  "fault line: 1 files of the module journal were edited in place in the shared folder and never put: tests/journal/__init__.py. Its holder codex opens them as they stand: p8 open 5-interfaces <path>.",
+  "fault line: 1 files of the module store were edited in place in the shared folder and never put: tests/store/__init__.py. Its holder codex opens them as they stand: p8 open 5-interfaces <path>.",
+  "fault line: 1 files of the module web were edited in place in the shared folder and never put: tests/web/__init__.py. Its holder codex opens them as they stand: p8 open 5-interfaces <path>.",
   "fault line: the card 6-acceptance is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
@@ -21,7 +34,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "5-interfaces",
   "6-acceptance",
   "7-first-cards"
  ],
@@ -31,7 +43,9 @@
   "commit": "c7609a34b8214be0af6a67f92fb64b2e21080446",
   "subject": "architecture: persistence, journal workflows and the browser have separate owners"
  },
- "working": [],
- "written": 1797102007.8,
- "written_at": "2026-12-12 19:00:07 UTC"
+ "working": [
+  "codex"
+ ],
+ "written": 1797102011.6,
+ "written_at": "2026-12-12 19:00:11 UTC"
 }
