@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "5-interfaces",
    "claimed": 1797102011.454,
-   "last_sign_minutes_ago": 0.3,
-   "minutes_in_hand": 0.3,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.4,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -17,7 +17,8 @@
     "contracts",
     "store",
     "journal",
-    "web"
+    "web",
+    "app"
    ]
   }
  ],
@@ -46,6 +47,6 @@
  "working": [
   "codex"
  ],
- "written": 1797102031.5,
- "written_at": "2026-12-12 19:00:31 UTC"
+ "written": 1797102036.4,
+ "written_at": "2026-12-12 19:00:36 UTC"
 }

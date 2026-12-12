@@ -10,6 +10,9 @@
   "p8 commit 5-interfaces --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
   "p8 done 5-interfaces --agent <you>"
  ],
+ "extended": [
+  "app"
+ ],
  "id": "5-interfaces",
  "module": "project",
  "owner": "codex",
@@ -19,7 +22,8 @@
   "contracts",
   "store",
   "journal",
-  "web"
+  "web",
+  "app"
  ],
  "title": "Write the hard contracts: an interface, a fake and a contract test for each module"
 }
