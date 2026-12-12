@@ -2,25 +2,30 @@
  "agents": [
   {
    "agent": "codex",
-   "card": "1-brief",
-   "minutes_ago": 0.0,
-   "state": "finished"
+   "card": "2-settings",
+   "claimed": 1797101611.417,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.0,
+   "minutes_left": null,
+   "module": "project",
+   "note": null,
+   "of": null,
+   "reason": null,
+   "state": "working",
+   "step": null,
+   "surface": [
+    "project"
+   ]
   }
  ],
  "faults": [
-  "fault line: the card 2-settings is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 3-soft-contracts is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 4-schematic is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 6-acceptance is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
-  "fault line: the card 7-first-cards is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
+  "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
   "count": 0,
   "oldest_minutes": null
  },
  "open_unheld": [
-  "2-settings",
   "3-soft-contracts",
   "4-schematic",
   "5-interfaces",
@@ -33,7 +38,9 @@
   "commit": "9ed02df9909d12da81bb8efdc73101e99ec4d8d6",
   "subject": "project: Stillroom is a persistent personal fermentation journal"
  },
- "working": [],
- "written": 1797101606.3,
- "written_at": "2026-12-12 18:53:26 UTC"
+ "working": [
+  "codex"
+ ],
+ "written": 1797101611.6,
+ "written_at": "2026-12-12 18:53:31 UTC"
 }
