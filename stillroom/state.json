@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "14-publish",
    "claimed": 1797106198.135,
-   "last_sign_minutes_ago": 0.5,
-   "minutes_in_hand": 0.5,
+   "last_sign_minutes_ago": 0.0,
+   "minutes_in_hand": 0.8,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -20,19 +20,19 @@
   {
    "agent": "journal",
    "card": "join-web",
-   "minutes_ago": 0.0,
+   "minutes_ago": 0.3,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 9.4,
+   "minutes_ago": 9.7,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "12-web-journal",
-   "minutes_ago": 1.4,
+   "minutes_ago": 1.7,
    "state": "finished"
   }
  ],
@@ -51,6 +51,6 @@
  "working": [
   "codex"
  ],
- "written": 1797106230.8,
- "written_at": "2026-12-12 20:10:30 UTC"
+ "written": 1797106248.4,
+ "written_at": "2026-12-12 20:10:48 UTC"
 }
