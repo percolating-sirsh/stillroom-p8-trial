@@ -59,7 +59,6 @@
   }
  ],
  "faults": [
-  "fault line: the card 13-compose is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park.",
   "fault line: the card 14-publish is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -67,7 +66,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "13-compose",
   "14-publish"
  ],
  "project": "stillroom",
@@ -81,6 +79,6 @@
   "store",
   "web"
  ],
- "written": 1797105601.5,
- "written_at": "2026-12-12 20:00:01 UTC"
+ "written": 1797105604.8,
+ "written_at": "2026-12-12 20:00:04 UTC"
 }
