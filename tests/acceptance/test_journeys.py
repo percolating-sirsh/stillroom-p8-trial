@@ -65,10 +65,15 @@ def test_samples_preserve_personal_work(tmp_path: Path) -> None:
 
 
 def test_bad_requests_do_not_change_persistent_shelf(tmp_path: Path) -> None:
-    """WEB-4: Invalid and foreign-origin mutations cannot create durable batches."""
+    """WEB-7: Forged Host/Origin pairs cannot read or mutate the composed journal (WEB-4, WEB-5)."""
     database = tmp_path / "validation.db"
     with TestClient(create_app(database, today)) as client:
         assert client.post("/api/batches", json={**new_batch(), "name": " "}).status_code == 422
         response = client.post("/api/batches", json=new_batch(), headers={"Origin": "https://foreign.test"})
         assert response.status_code == 403
+        forged = {"Host": "foreign.test", "Origin": "http://foreign.test"}
+        assert client.get("/api/batches", headers=forged).status_code == 403
+        assert client.post("/api/batches", json=new_batch(), headers=forged).status_code == 403
         assert client.get("/api/batches").json() == []
+    with TestClient(create_app(database, today)) as reopened:
+        assert reopened.get("/api/batches").json() == []
