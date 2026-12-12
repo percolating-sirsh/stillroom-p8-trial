@@ -1,0 +1,58 @@
+name: Trunk build and Stillroom preview
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stillroom-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+          cache: pip
+      - name: Install application dependencies
+        run: python -m pip install -r requirements.txt
+      - name: Install verified p8 0.0.7
+        shell: bash
+        run: |
+          task_install="$(mktemp -d)"
+          cd "$task_install"
+          release=https://github.com/Percolation-Labs/p8-build/releases/download/v0.0.7
+          curl -fsSLO "$release/install.sh"
+          curl -fsSLO "$release/SHA256SUMS"
+          grep ' install.sh$' SHA256SUMS | sha256sum -c -
+          sh install.sh --version 0.0.7
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Build the trunk
+        run: p8b build
+      - name: Prepare the labelled design preview
+        run: |
+          mkdir -p .local/pages
+          cp .p8/contracts/design/stillroom.html .local/pages/index.html
+          touch .local/pages/.nojekyll
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: .local/pages
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish the design preview
+        id: deployment
+        uses: actions/deploy-pages@v4
