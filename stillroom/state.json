@@ -5,7 +5,7 @@
    "card": "3-soft-contracts",
    "claimed": 1797101643.714,
    "last_sign_minutes_ago": 0.3,
-   "minutes_in_hand": 4.9,
+   "minutes_in_hand": 5.0,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -34,12 +34,12 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "41a27fb94c6b03dd89f66af7352070e668a9fb46",
-  "subject": "project: founding retains the P8 Build defaults"
+  "commit": "5e28f8ce927fbfc2ce693f462b24dd3cb61dc5e8",
+  "subject": "design: Stillroom has a tactile shelf and a calm observation journal"
  },
  "working": [
   "codex"
  ],
- "written": 1797101940.7,
- "written_at": "2026-12-12 18:59:00 UTC"
+ "written": 1797101944.8,
+ "written_at": "2026-12-12 18:59:04 UTC"
 }
