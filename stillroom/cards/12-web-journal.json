@@ -11,9 +11,13 @@
  "id": "12-web-journal",
  "module": "web",
  "owner": null,
- "status": "open",
+ "status": "waiting",
  "surface": [
   "web"
  ],
- "title": "Write observations and start batches from the browser"
+ "title": "Write observations and start batches from the browser",
+ "waits_on": [
+  "11-web-shelf"
+ ],
+ "waits_why": "Journal follows the real shelf"
 }

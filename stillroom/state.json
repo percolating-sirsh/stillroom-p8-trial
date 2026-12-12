@@ -4,8 +4,8 @@
    "agent": "web",
    "card": "10-web-api",
    "claimed": 1797105597.195,
-   "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "last_sign_minutes_ago": 0.1,
+   "minutes_in_hand": 0.1,
    "minutes_left": null,
    "module": "web",
    "note": null,
@@ -21,8 +21,8 @@
    "agent": "store",
    "card": "8-store",
    "claimed": 1797105574.3,
-   "last_sign_minutes_ago": 0.4,
-   "minutes_in_hand": 0.4,
+   "last_sign_minutes_ago": 0.5,
+   "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "store",
    "note": null,
@@ -54,7 +54,7 @@
   {
    "agent": "codex",
    "card": "7-first-cards",
-   "minutes_ago": 0.8,
+   "minutes_ago": 0.9,
    "state": "finished"
   }
  ],
@@ -67,7 +67,6 @@
   "oldest_minutes": null
  },
  "open_unheld": [
-  "12-web-journal",
   "13-compose",
   "14-publish"
  ],
@@ -82,6 +81,6 @@
   "store",
   "web"
  ],
- "written": 1797105599.1,
- "written_at": "2026-12-12 19:59:59 UTC"
+ "written": 1797105601.5,
+ "written_at": "2026-12-12 20:00:01 UTC"
 }
