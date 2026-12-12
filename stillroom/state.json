@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "14-publish",
    "claimed": 1797106198.135,
-   "last_sign_minutes_ago": 0.4,
-   "minutes_in_hand": 0.4,
+   "last_sign_minutes_ago": 0.5,
+   "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -22,7 +22,7 @@
    "card": "join-web",
    "claimed": 1797106198.286,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.4,
+   "minutes_in_hand": 0.5,
    "minutes_left": null,
    "module": "app",
    "note": "Checking foreign Host and matching Origin on composed reads and writes",
@@ -37,13 +37,13 @@
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 9.2,
+   "minutes_ago": 9.3,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "12-web-journal",
-   "minutes_ago": 1.2,
+   "minutes_ago": 1.3,
    "state": "finished"
   }
  ],
@@ -56,13 +56,13 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "226cca9dccecb6b3626378dca306f94252284b29",
-  "subject": "contracts: local HTTP access rejects foreign hosts independently of origins"
+  "commit": "5a1ab83d0c9178cc74272c69a00ee8caa3fe2143",
+  "subject": "app: forged matching Host and Origin cannot reach the persistent journal"
  },
  "working": [
   "codex",
   "journal"
  ],
- "written": 1797106221.4,
- "written_at": "2026-12-12 20:10:21 UTC"
+ "written": 1797106225.9,
+ "written_at": "2026-12-12 20:10:25 UTC"
 }
