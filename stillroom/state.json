@@ -21,7 +21,7 @@
    "agent": "codex",
    "card": "13-compose",
    "claimed": 1797105717.653,
-   "last_sign_minutes_ago": 0.5,
+   "last_sign_minutes_ago": 0.6,
    "minutes_in_hand": 1.4,
    "minutes_left": null,
    "module": "app",
@@ -63,6 +63,6 @@
   "codex",
   "web"
  ],
- "written": 1797105799.8,
- "written_at": "2026-12-12 20:03:19 UTC"
+ "written": 1797105801.6,
+ "written_at": "2026-12-12 20:03:21 UTC"
 }
