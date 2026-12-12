@@ -1,6 +1,6 @@
 # stillroom
 
-A P8 Build project.
+Stillroom is a beautiful, full-stack fermentation journal for curious home fermenters: a quiet place to keep batches of kimchi, sourdough, kombucha and seasonal experiments, record observations, and plan the next check-in. Build a warm, tactile website with an editorial shelf of illustrated jars, individual batch journals, search and filters, and a clear next-check-in list, backed by a real SQLite database and a Python web service. This local, single-person edition saves real changes across restarts; its sample collection is explicitly labelled. Develop it through meaningful, honestly dated commits and report what using p8-build 0.0.3 actually felt like.
 
 - `p8 board` lists the cards. `p8 claim <card> --agent <you>` takes one and prints what it says: what to do, its rule and what closes it.
 - `.p8/schematic.json` is the source: modules, arrows and the cards on the board.
