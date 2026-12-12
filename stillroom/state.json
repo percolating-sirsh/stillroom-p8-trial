@@ -5,7 +5,7 @@
    "card": "14-publish",
    "claimed": 1797106198.135,
    "last_sign_minutes_ago": 0.1,
-   "minutes_in_hand": 0.9,
+   "minutes_in_hand": 1.0,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -20,19 +20,19 @@
   {
    "agent": "journal",
    "card": "join-web",
-   "minutes_ago": 0.3,
+   "minutes_ago": 0.4,
    "state": "finished"
   },
   {
    "agent": "store",
    "card": "8-store",
-   "minutes_ago": 9.7,
+   "minutes_ago": 9.8,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "12-web-journal",
-   "minutes_ago": 1.7,
+   "minutes_ago": 1.8,
    "state": "finished"
   }
  ],
@@ -45,12 +45,12 @@
  "project": "stillroom",
  "trunk": {
   "build": null,
-  "commit": "5a1ab83d0c9178cc74272c69a00ee8caa3fe2143",
-  "subject": "app: forged matching Host and Origin cannot reach the persistent journal"
+  "commit": "b033891a8e31c2146fb2f6aab43cb4ecd6f4e34b",
+  "subject": "project: the local app has reproducible setup and a public design preview pipeline"
  },
  "working": [
   "codex"
  ],
- "written": 1797106251.3,
- "written_at": "2026-12-12 20:10:51 UTC"
+ "written": 1797106255.9,
+ "written_at": "2026-12-12 20:10:55 UTC"
 }
