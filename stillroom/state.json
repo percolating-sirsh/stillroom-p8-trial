@@ -5,7 +5,7 @@
    "card": "4-schematic",
    "claimed": 1797101954.45,
    "last_sign_minutes_ago": 0.0,
-   "minutes_in_hand": 0.0,
+   "minutes_in_hand": 0.6,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -19,6 +19,10 @@
   }
  ],
  "faults": [
+  "fault line: 9 files of the module contracts were edited in place in the shared folder and never put: stillroom/journal/__init__.py, stillroom/journal/interface.py, stillroom/store/__init__.py and 6 more. Nobody holds it.",
+  "fault line: 1 files of the module journal were edited in place in the shared folder and never put: tests/journal/__init__.py. Nobody holds it.",
+  "fault line: 1 files of the module store were edited in place in the shared folder and never put: tests/store/__init__.py. Nobody holds it.",
+  "fault line: 1 files of the module web were edited in place in the shared folder and never put: tests/web/__init__.py. Nobody holds it.",
   "fault line: the card 5-interfaces is open and in nobody's hands. Claim it, or park it on the roadmap with p8 park."
  ],
  "needs_unclaimed": {
@@ -39,6 +43,6 @@
  "working": [
   "codex"
  ],
- "written": 1797101954.7,
- "written_at": "2026-12-12 18:59:14 UTC"
+ "written": 1797101990.1,
+ "written_at": "2026-12-12 18:59:50 UTC"
 }
