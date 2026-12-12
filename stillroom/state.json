@@ -4,8 +4,8 @@
    "agent": "codex",
    "card": "14-publish",
    "claimed": 1797106198.135,
-   "last_sign_minutes_ago": 0.6,
-   "minutes_in_hand": 1.5,
+   "last_sign_minutes_ago": 2.1,
+   "minutes_in_hand": 3.1,
    "minutes_left": null,
    "module": "project",
    "note": null,
@@ -20,13 +20,13 @@
   {
    "agent": "journal",
    "card": "join-web",
-   "minutes_ago": 1.0,
+   "minutes_ago": 2.5,
    "state": "finished"
   },
   {
    "agent": "web",
    "card": "12-web-journal",
-   "minutes_ago": 2.4,
+   "minutes_ago": 3.9,
    "state": "finished"
   }
  ],
@@ -38,13 +38,17 @@
  "open_unheld": [],
  "project": "stillroom",
  "trunk": {
-  "build": null,
+  "build": {
+   "commit": "7c962df56b3262ba3f26f49ff2de56326a8e7f2f",
+   "passed": true,
+   "t": 1797106294.975491
+  },
   "commit": "7c962df56b3262ba3f26f49ff2de56326a8e7f2f",
   "subject": "project: the local app has reproducible setup and a public design preview pipeline"
  },
  "working": [
   "codex"
  ],
- "written": 1797106290.9,
- "written_at": "2026-12-12 20:11:30 UTC"
+ "written": 1797106383.7,
+ "written_at": "2026-12-12 20:13:03 UTC"
 }
