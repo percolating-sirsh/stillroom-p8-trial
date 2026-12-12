@@ -275,6 +275,122 @@
       ],
       "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
       "accept": "Done when p8 board shows building cards that are open, and an agent can claim one."
+    },
+    {
+      "id": "8-store",
+      "module": "store",
+      "title": "Persist batch journals atomically in SQLite",
+      "surface": [
+        "store"
+      ],
+      "accept": "A batch and its observations survive rebuilding the store; stale writes are refused.",
+      "after": [],
+      "do": [
+        "Claim the card and read its interfaces and signed soft contracts.",
+        "Edit only through p8 open and p8 put; run p8 test for this module.",
+        "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+      ]
+    },
+    {
+      "id": "9-journal",
+      "module": "journal",
+      "title": "Make journal workflows safe to retry",
+      "surface": [
+        "journal"
+      ],
+      "accept": "Create, observe, search, finish, reopen and reschedule through the journal interface.",
+      "after": [],
+      "do": [
+        "Claim the card and read its interfaces and signed soft contracts.",
+        "Edit only through p8 open and p8 put; run p8 test for this module.",
+        "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+      ]
+    },
+    {
+      "id": "10-web-api",
+      "module": "web",
+      "title": "Serve validated JSON workflows and a working entry page",
+      "surface": [
+        "web"
+      ],
+      "accept": "HTTP contract tests exercise all routes, error mappings, origin checks and sample loading.",
+      "after": [],
+      "do": [
+        "Claim the card and read its interfaces and signed soft contracts.",
+        "Edit only through p8 open and p8 put; run p8 test for this module.",
+        "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+      ]
+    },
+    {
+      "id": "11-web-shelf",
+      "module": "web",
+      "title": "Give real batches the approved Stillroom shelf",
+      "surface": [
+        "web"
+      ],
+      "accept": "The browser lists, searches and filters persisted batches in the accepted desktop and phone design.",
+      "after": [
+        "10-web-api"
+      ],
+      "do": [
+        "Claim the card and read its interfaces and signed soft contracts.",
+        "Edit only through p8 open and p8 put; run p8 test for this module.",
+        "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+      ]
+    },
+    {
+      "id": "12-web-journal",
+      "module": "web",
+      "title": "Write observations and start batches from the browser",
+      "surface": [
+        "web"
+      ],
+      "accept": "A person creates a batch, writes an observation, reschedules and finishes/reopens without losing input on save failure.",
+      "after": [
+        "11-web-shelf"
+      ],
+      "do": [
+        "Claim the card and read its interfaces and signed soft contracts.",
+        "Edit only through p8 open and p8 put; run p8 test for this module.",
+        "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+      ]
+    },
+    {
+      "id": "13-compose",
+      "module": "app",
+      "title": "Run the complete local journal from one command",
+      "surface": [
+        "app"
+      ],
+      "accept": "The composed app persists a full workflow across process restart and binds to loopback.",
+      "after": [
+        "8-store",
+        "9-journal",
+        "10-web-api"
+      ],
+      "do": [
+        "Claim the card and read its interfaces and signed soft contracts.",
+        "Edit only through p8 open and p8 put; run p8 test for this module.",
+        "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+      ]
+    },
+    {
+      "id": "14-publish",
+      "module": "project",
+      "title": "Publish the approved design preview and reproducible setup",
+      "surface": [
+        "project"
+      ],
+      "accept": "GitHub Pages serves a labelled preview and the README gives verified local run instructions.",
+      "after": [
+        "12-web-journal",
+        "13-compose"
+      ],
+      "do": [
+        "Claim the card and read its interfaces and signed soft contracts.",
+        "Edit only through p8 open and p8 put; run p8 test for this module.",
+        "Commit meaningful increments citing existing clauses; demonstrate acceptance and close the card."
+      ]
     }
   ]
 }
