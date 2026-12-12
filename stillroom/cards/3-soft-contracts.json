@@ -1,0 +1,24 @@
+{
+ "accept": "Done when an agent can decide from the three files without asking, so the modules can be drawn.",
+ "do": [
+  "p8 claim 3-soft-contracts --agent <you>",
+  "A file you write by hand is edited through the tool: p8 open 3-soft-contracts <path> --agent <you> says where its copy is, you edit the copy, and p8 put 3-soft-contracts --agent <you> puts it into the project. A file a p8 command writes needs neither.",
+  ".p8/contracts/philosophy.md is the philosophy of P8 Build, signed off. Read its section \"First\". Under \"## This project\" at its end, write what this project believes and what it refuses, as short statements an agent can decide from.",
+  ".p8/contracts/language.md: one word for one thing. List the words the product uses and the words it never uses.",
+  "If the product has a face, its design language (.p8/contracts/design/README.md) and its design specs (HTML mockups beside it) are sister contracts of the philosophy and are signed off with it. A mockup is the contract. If it has no face, say so there.",
+  "Research feeds this step. What was read and what was turned down goes in the commit message.",
+  "Replace each \"Not signed off.\" with \"Signed off by <person> on <date>.\" when the person agrees.",
+  "A decision with nothing to commit is not a decision. Every decision changes a contract: a belief or a refusal here, the language, a setting, the schematic or an interface. There is no log of decisions, and Git keeps the reasons in the commit.",
+  "p8 commit 3-soft-contracts --agent <you> -m \"<what is now true, in one line>\n\n<the reasoning>\nClause: <ID>: <text>\"",
+  "p8 done 3-soft-contracts --agent <you>"
+ ],
+ "id": "3-soft-contracts",
+ "module": "project",
+ "owner": null,
+ "rule": "One commit closes this step, and it changes a real file. The reasoning, what was read, the references and what was turned down go in the message of that commit, under its first line. Never an empty commit: a rebase drops it. Each statement the project must now keep is a line in the message: Clause: <ID>: <text>.",
+ "status": "open",
+ "surface": [
+  "project"
+ ],
+ "title": "Write what the project believes, the words it uses and what it looks like"
+}
